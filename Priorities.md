@@ -1,4 +1,4 @@
-## Phase 1 or 2 ?
+## Stage 1 or 2 ?
 
 1. Central new language features (in the sense that they are difficult to implement correctly and/or likely to be used heavily)
   - arrow functions
@@ -33,7 +33,7 @@ Way down: More fringe language features
   - tail calls
 
 
-## Phase 2
+## Stage 2
 
 ### Built-ins
 
