@@ -17,5 +17,6 @@
 - OSS
   - Reports
     - [recast - gh-153: Treat comment objects as reprintable AST nodes](https://github.com/benjamn/recast/issues/153) ([reported via comment](https://github.com/benjamn/recast/pull/152#issuecomment-74110506))
+    - [recast - gh-156: Computed Properties losing brackets when printed](https://github.com/benjamn/recast/issues/156)
   - Patches
     - [Sweet.js - gh-451: Recognize function declarations](https://github.com/mozilla/sweet.js/pull/451)
