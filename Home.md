@@ -4,6 +4,7 @@
   - Reports
     - [Issue 3895: Array.prototype.find incorrectly skips "holes" ](https://code.google.com/p/v8/issues/detail?id=3895&thanks=3895&ts=1424191701)
     - [Issue 3897: No distinct IteratorPrototype value](https://code.google.com/p/v8/issues/detail?id=3897&thanks=3897&ts=1424212636)
+    - [Block scoping tests: "Dynamic lookup from closure" inner function never runs](https://code.google.com/p/v8/issues/detail?id=3921&thanks=3921&ts=1424892559)
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
 - Test262
