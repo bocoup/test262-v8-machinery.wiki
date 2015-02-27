@@ -1,4 +1,4 @@
-The documentation to build v8 is not sorted well, so here's a fast step by step guide to keep track until v8 is up and running in your system.
+The documentation to build v8 is not well sorted, so here's a fast step by step guide to keep track until v8 is up and running in your system.
 
 > Notice this guide doesn't include the steps to build v8 on a Windows system.
 
