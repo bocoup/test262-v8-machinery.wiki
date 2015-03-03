@@ -6,6 +6,7 @@
     - [Issue 3897: No distinct IteratorPrototype value](https://code.google.com/p/v8/issues/detail?id=3897&thanks=3897&ts=1424212636)
     - [Issue 3921: Block scoping tests: "Dynamic lookup from closure" inner function never runs](https://code.google.com/p/v8/issues/detail?id=3921&thanks=3921&ts=1424892559)
     - [Issue 3932: Block scoping tests: "closure_in_for_cond" in block-for is never called](https://code.google.com/p/v8/issues/detail?id=3932&thanks=3932&ts=1425066600)
+    - [Issue 3938: const bindings in for loop: invalid assignment in next expression](https://code.google.com/p/v8/issues/detail?id=3938&thanks=3938&ts=1425341584)
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
 - Test262
