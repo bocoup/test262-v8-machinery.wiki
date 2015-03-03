@@ -1,0 +1,2 @@
+- Computed Property Names
+  - Generator versions of all tests
