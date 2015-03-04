@@ -1,5 +1,6 @@
 - Computed Property Names
   - Generator versions of all tests
+  - Hex values as computed property key names: `test/language/computed-property-names/computed-property-names-double-name.js`
 - for..of
   - continue/break/return from a `finally` block                                
   - https://github.com/tc39/test262/pull/184#commitcomment-10003361
