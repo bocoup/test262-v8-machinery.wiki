@@ -3,3 +3,7 @@
 - for..of
   - continue/break/return from a `finally` block                                
   - https://github.com/tc39/test262/pull/184#commitcomment-10003361
+
+
+- Write proposal for %ArgumentsPrototype%
+  - Model after %IteratorPrototype%
