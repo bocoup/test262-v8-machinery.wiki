@@ -10,6 +10,7 @@
     - [Issue 3939: Invalid source strings for "Test function declarations in statement position in strict mode." tests](https://code.google.com/p/v8/issues/detail?id=3939)
     - [Issue 3944: All functions born of non-legacy function syntactic forms do not have caller and arguments properties](https://code.google.com/p/v8/issues/detail?id=3944) This bug was accidentally deleted.
       - [Issue 3945: Computed static property named prototype is read only](https://code.google.com/p/v8/issues/detail?id=3945)
+      - [Issue 3946: All functions born of non-legacy function syntactic forms do not have caller and arguments properties](https://code.google.com/p/v8/issues/detail?id=3946) (refiled)
 
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
