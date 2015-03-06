@@ -12,6 +12,7 @@
   - continue/break/return from a `finally` block                                
   - https://github.com/tc39/test262/pull/184#commitcomment-10003361
 
+- %TypedArray% intrinsic object http://people.mozilla.org/~jorendorff/es6-draft.html#sec-%typedarray%-intrinsic-object
 
 - Write proposal for %ArgumentsPrototype%
   - Model after %IteratorPrototype%
