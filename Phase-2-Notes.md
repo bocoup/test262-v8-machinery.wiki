@@ -12,6 +12,8 @@
   - continue/break/return from a `finally` block                                
   - https://github.com/tc39/test262/pull/184#commitcomment-10003361
 
+- Iterator subclass prototypes. V8 incorrectly asserts that they should be `Object.prototype`, while the spec states that they should be `IteratorPrototype` (see [23.2.5.2 The %SetIteratorPrototype% Object](http://people.mozilla.org/~jorendorff/es6-draft.html#sec-%setiteratorprototype%-object) for example). [Issue filed against V8](https://code.google.com/p/v8/issues/detail?id=3568)
+
 - Symbol
   - Well-Known Symbols
   - Symbol.for
