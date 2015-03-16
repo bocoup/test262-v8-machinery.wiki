@@ -9,11 +9,11 @@
     - [Issue 3938: const bindings in for loop: invalid assignment in next expression](https://code.google.com/p/v8/issues/detail?id=3938)
     - [Issue 3939: Invalid source strings for "Test function declarations in statement position in strict mode." tests](https://code.google.com/p/v8/issues/detail?id=3939)
     - [Issue 3944: All functions born of non-legacy function syntactic forms do not have caller and arguments properties](https://code.google.com/p/v8/issues/detail?id=3944) This bug was accidentally deleted.
-      - [Issue 3945: Computed static property named prototype is read only](https://code.google.com/p/v8/issues/detail?id=3945)
-      - [Issue 3946: All functions born of non-legacy function syntactic forms do not have caller and arguments properties](https://code.google.com/p/v8/issues/detail?id=3946) (refiled)
-      - [Issue 3964:  Object.{getPrototypeOf, getOwnPropertyDescriptor}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3964&thanks=3964&ts=1426532063)
-      - [Issue 3965: Object.{freeze, preventExtensions, seal}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3965&thanks=3965&ts=1426532446)
-      - [Issue 3966:  Object.{isExtensible, isFrozen, isSealed}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3966&thanks=3966&ts=1426532682)
+    - [Issue 3945: Computed static property named prototype is read only](https://code.google.com/p/v8/issues/detail?id=3945)
+    - [Issue 3946: All functions born of non-legacy function syntactic forms do not have caller and arguments properties](https://code.google.com/p/v8/issues/detail?id=3946) (refiled)
+    - [Issue 3964:  Object.{getPrototypeOf, getOwnPropertyDescriptor}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3964&thanks=3964&ts=1426532063)
+    - [Issue 3965: Object.{freeze, preventExtensions, seal}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3965&thanks=3965&ts=1426532446)
+    - [Issue 3966:  Object.{isExtensible, isFrozen, isSealed}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3966&thanks=3966&ts=1426532682)
 
 
 
