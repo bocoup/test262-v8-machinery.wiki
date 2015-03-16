@@ -17,6 +17,10 @@
   - Symbol.for
   - Symbol.keyFor
 
+- Annex E
+  - https://people.mozilla.org/~jorendorff/es6-draft.html#sec-additions-and-changes-that-introduce-incompatibilities-with-prior-editions
+
+
 - [22.2.1 The %TypedArray% intrinsic object](http://people.mozilla.org/~jorendorff/es6-draft.html#sec-%typedarray%-intrinsic-object)
 
 - Write proposal for %ArgumentsPrototype%
