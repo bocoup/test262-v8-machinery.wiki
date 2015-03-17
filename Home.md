@@ -14,8 +14,8 @@
     - [Issue 3964:  Object.{getPrototypeOf, getOwnPropertyDescriptor}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3964&thanks=3964&ts=1426532063)
     - [Issue 3965: Object.{freeze, preventExtensions, seal}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3965&thanks=3965&ts=1426532446)
     - [Issue 3966:  Object.{isExtensible, isFrozen, isSealed}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3966&thanks=3966&ts=1426532682)
-
-
+    - [Issue 3971:	Symbol may not be used as a WeakMap key](https://code.google.com/p/v8/issues/detail?id=3971&thanks=3971&ts=1426617353)
+    - [ Issue 3970:	Symbol may not be used as a WeakSet entry](https://code.google.com/p/v8/issues/detail?id=3970&thanks=3970&ts=1426617323)
 
 
   - Patches
