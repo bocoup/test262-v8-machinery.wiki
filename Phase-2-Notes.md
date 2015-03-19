@@ -22,8 +22,11 @@
   - Symbol.for
   - Symbol.keyFor
   - Object.getOwnPropertySymbols
+  - Object.getOwnPropertyNames
+    - Doesn't return symbols
   - Object.getOwnPropertyDescriptor
   - Object.keys
+    - Doesn't return symbols
   - Object.defineProperty 
     - Accessors
       - default
