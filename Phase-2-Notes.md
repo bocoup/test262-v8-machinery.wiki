@@ -22,6 +22,7 @@
   - Symbol.for
   - Symbol.keyFor
   - Object.getOwnPropertySymbols
+  - Object.keys
 
 - typeof (https://people.mozilla.org/~jorendorff/es6-draft.html#sec-typeof-operator-runtime-semantics-evaluation)
   - boolean
