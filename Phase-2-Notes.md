@@ -23,6 +23,11 @@
   - Symbol.keyFor
   - Object.getOwnPropertySymbols
   - Object.keys
+  - Object.defineProperty 
+    - Accessors
+      - default
+      - writable
+      - configurable 
 
 - typeof (https://people.mozilla.org/~jorendorff/es6-draft.html#sec-typeof-operator-runtime-semantics-evaluation)
   - boolean
