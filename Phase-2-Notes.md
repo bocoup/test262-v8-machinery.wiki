@@ -21,6 +21,7 @@
   - Well-Known Symbols
   - Symbol.for
   - Symbol.keyFor
+  - Object.getOwnPropertySymbols
 
 - Annex E
   - https://people.mozilla.org/~jorendorff/es6-draft.html#sec-additions-and-changes-that-introduce-incompatibilities-with-prior-editions
