@@ -23,6 +23,16 @@
   - Symbol.keyFor
   - Object.getOwnPropertySymbols
 
+- typeof (https://people.mozilla.org/~jorendorff/es6-draft.html#sec-typeof-operator-runtime-semantics-evaluation)
+  - boolean
+  - function
+  - number
+  - object  
+  - string
+  - symbol
+  - undefined
+  
+
 - Annex E
   - https://people.mozilla.org/~jorendorff/es6-draft.html#sec-additions-and-changes-that-introduce-incompatibilities-with-prior-editions
 
