@@ -24,6 +24,7 @@
 - SpiderMonkey 
   - Reports
     - [Bug 1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736)
+    - [Bug 1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191)
 - Test262
   - Reports
     - [gh-144: ES6-specific tests with an es5id?](https://github.com/tc39/test262/issues/144)
