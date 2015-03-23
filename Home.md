@@ -24,10 +24,13 @@
 
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
+
 - SpiderMonkey 
   - Reports
     - [Bug 1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736)
     - [Bug 1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191)
+    - [Bug 1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532)
+
 - Test262
   - Reports
     - [gh-144: ES6-specific tests with an es5id?](https://github.com/tc39/test262/issues/144)
