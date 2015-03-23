@@ -19,6 +19,7 @@
     - [Issue 3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://code.google.com/p/v8/issues/detail?id=3975&thanks=3975&ts=1426780340)
     - [Issue 3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979)
     - [Issue 3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982)
+    - [Issue 3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983)
 
 
   - Patches
