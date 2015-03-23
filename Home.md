@@ -34,6 +34,8 @@
   - Patches
     - [gh-148: Update front matter to include eithe es5id or es6id where missing. Closes gh-144 #148](https://github.com/tc39/test262/pull/148)
     - [gh-151: Contributing: updates the Test Case Names section. Closes gh-150](https://github.com/tc39/test262/pull/151)
+- ECMAScript specification
+  - [Bug 4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206)
 - OSS
   - Reports
     - [recast - gh-153: Treat comment objects as reprintable AST nodes](https://github.com/benjamn/recast/issues/153) ([reported via comment](https://github.com/benjamn/recast/pull/152#issuecomment-74110506))
