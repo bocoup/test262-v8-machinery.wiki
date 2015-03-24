@@ -20,6 +20,7 @@
     - [Issue 3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979)
     - [Issue 3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982)
     - [Issue 3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983)
+    - [Issue 3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986)
 
 
   - Patches
