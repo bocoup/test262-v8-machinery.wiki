@@ -42,6 +42,11 @@
     - [gh-151: Contributing: updates the Test Case Names section. Closes gh-150](https://github.com/tc39/test262/pull/151)
 - ECMAScript specification
   - [Bug 4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206)
+
+- HTML View of the Draft
+  - Patches
+    - [gh-88 Fix broken references](https://github.com/jorendorff/es-spec-html/pull/88)
+
 - OSS
   - Reports
     - [recast - gh-153: Treat comment objects as reprintable AST nodes](https://github.com/benjamn/recast/issues/153) ([reported via comment](https://github.com/benjamn/recast/pull/152#issuecomment-74110506))
