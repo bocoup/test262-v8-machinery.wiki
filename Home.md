@@ -21,7 +21,7 @@
     - [Issue 3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982)
     - [Issue 3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983)
     - [Issue 3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986)
-
+    - [Issue 3991: %Generator% intrinsic incorrectly implemented as a function](https://code.google.com/p/v8/issues/detail?id=3991)
 
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
