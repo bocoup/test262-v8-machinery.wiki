@@ -10,7 +10,7 @@
 
 - generators
   - Syntax tests for `yield *` formations
-  - Semantics for `return` prototype method
+  - Semantics for `return` prototype method (not yet implemented in V8)
 
 - for..of
   - continue/break/return from a `finally` block                                
