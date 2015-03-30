@@ -16,7 +16,9 @@
   - continue/break/return from a `finally` block                                
   - https://github.com/tc39/test262/pull/184#commitcomment-10003361
 
-- Iterator subclass prototypes. V8 incorrectly asserts that they should be `Object.prototype`, while the spec states that they should be `IteratorPrototype` (see [23.2.5.2 The %SetIteratorPrototype% Object](http://people.mozilla.org/~jorendorff/es6-draft.html#sec-%setiteratorprototype%-object) for example). [Issue filed against V8](https://code.google.com/p/v8/issues/detail?id=3568)
+- Native iterators
+  - Subclass prototypes. V8 incorrectly asserts that they should be `Object.prototype`, while the spec states that they should be `IteratorPrototype` (see [23.2.5.2 The %SetIteratorPrototype% Object](http://people.mozilla.org/~jorendorff/es6-draft.html#sec-%setiteratorprototype%-object) for example). [Issue filed against V8](https://code.google.com/p/v8/issues/detail?id=3568)
+  - `next` methods should throw a `TypeError` if the context does not have all the internal slots of the appropriate iterator interface (e.g. [22.1.5.2.1 %ArrayIteratorPrototype%.next( )](https://people.mozilla.org/~jorendorff/es6-draft.html#sec-%arrayiteratorprototype%.next), step 3). Specifically test this is the case even when such an object is in the context's prototype chain. See [this comment](https://github.com/tc39/test262/pull/210#discussion_r27394897) for context.
 
 - Symbol
   - Well-Known Symbols
