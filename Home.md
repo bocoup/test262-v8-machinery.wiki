@@ -26,6 +26,7 @@
   - Patches
     - [fix exponentiation in harmony array-concat tests](https://chromium.googlesource.com/v8/v8.git/+/ea3f39486c37d6188706ac22081c610c9acc29db) Reported directly to V8 author Cait Potter
     - [Issue 1046963002: Remove invalid assertion ](https://codereview.chromium.org/1046963002/)
+    - [Issue 1049523003: Re-write duplicated assertions](https://codereview.chromium.org/1049523003/)
 
 - SpiderMonkey 
   - Reports
