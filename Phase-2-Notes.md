@@ -44,7 +44,9 @@
   - string
   - symbol
   - undefined
-  
+
+- String
+  - [`raw` method](https://people.mozilla.org/~jorendorff/es6-draft.html#sec-string.raw) lacks meaningful tests
 
 - Annex E
   - https://people.mozilla.org/~jorendorff/es6-draft.html#sec-additions-and-changes-that-introduce-incompatibilities-with-prior-editions
