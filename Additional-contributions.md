@@ -19,7 +19,7 @@ Issue | [3966:  Object.{isExtensible, isFrozen, isSealed}(non-object) throws Typ
 Issue | [3971: Symbol may not be used as a WeakMap key](https://code.google.com/p/v8/issues/detail?id=3971&thanks=3971&ts=1426617353) | Fixed
 Issue | [3970: Symbol may not be used as a WeakSet entry](https://code.google.com/p/v8/issues/detail?id=3970&thanks=3970&ts=1426617323) | Fixed
 Issue | [3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://code.google.com/p/v8/issues/detail?id=3975&thanks=3975&ts=1426780340) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
-Issue | [3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979) | Accepted
+Issue | [3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979) | Rejected (see [ECMAScript bug 4247](https://bugs.ecmascript.org/show_bug.cgi?id=4247))
 Issue | [3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982) | Accepted
 Issue | [3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983) | Accepted
 Issue | [3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986) | Accepted
@@ -51,9 +51,9 @@ Patch | [gh-151: Contributing: updates the Test Case Names section. Closes gh-15
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Issue | [4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206) | In progress
-Issue | [4210 - 25.1.1.3 - Incorrect parenthesis placement](https://bugs.ecmascript.org/show_bug.cgi?id=4210) | In progress
-Issue | [4247 - Inconsistent `prototype` property descriptors](https://bugs.ecmascript.org/show_bug.cgi?id=4247) | Confirmed
+Issue | [4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206) | Fixed
+Issue | [4210 - 25.1.1.3 - Incorrect parenthesis placement](https://bugs.ecmascript.org/show_bug.cgi?id=4210) | Fixed
+Issue | [4247 - Inconsistent `prototype` property descriptors](https://bugs.ecmascript.org/show_bug.cgi?id=4247) | Fixed
 
 ## HTML View of the Draft
 
