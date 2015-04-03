@@ -18,7 +18,7 @@ Issue | [3965: Object.{freeze, preventExtensions, seal}(non-object) throws TypeE
 Issue | [3966:  Object.{isExtensible, isFrozen, isSealed}(non-object) throws TypeError in violation of spec](https://code.google.com/p/v8/issues/detail?id=3966&thanks=3966&ts=1426532682) | Assigned
 Issue | [3971: Symbol may not be used as a WeakMap key](https://code.google.com/p/v8/issues/detail?id=3971&thanks=3971&ts=1426617353) | Fixed
 Issue | [3970: Symbol may not be used as a WeakSet entry](https://code.google.com/p/v8/issues/detail?id=3970&thanks=3970&ts=1426617323) | Fixed
-Issue | [3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://code.google.com/p/v8/issues/detail?id=3975&thanks=3975&ts=1426780340) | Contested (see [bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
+Issue | [3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://code.google.com/p/v8/issues/detail?id=3975&thanks=3975&ts=1426780340) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979) | Accepted
 Issue | [3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982) | Accepted
 Issue | [3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983) | Accepted
@@ -33,7 +33,7 @@ Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736) | New
-Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
+Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532) | New
 Issue | [1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184) | Rejected (invalid)
 
