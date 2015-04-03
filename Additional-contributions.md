@@ -61,7 +61,7 @@ Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Patch | [gh-88 Fix broken references](https://github.com/jorendorff/es-spec-html/pull/88) | Open
 
-## OSS
+## Open Source Software
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
