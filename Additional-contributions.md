@@ -27,6 +27,8 @@ Issue | [3991: %Generator% intrinsic incorrectly implemented as a function](http
 Issue | Incorrect use of logical XOR in `Array.prototype.concat` tests (no issue--reported directly to V8 contributor Cait Potter) | Fixed (via [Issue 921683006](https://codereview.chromium.org/921683006/))
 Patch | [1046963002: Remove invalid assertion ](https://codereview.chromium.org/1046963002/) | Merged
 Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium.org/1049523003/) | Merged
+Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Under review
+Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Under review
 
 ## SpiderMonkey
 
