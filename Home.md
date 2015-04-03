@@ -47,6 +47,7 @@
 - ECMAScript specification
   - [Bug 4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206)
   - [Bug 4210 - 25.1.1.3 - Incorrect parenthesis placement](https://bugs.ecmascript.org/show_bug.cgi?id=4210)
+  - [Bug 4247 - Inconsistent `prototype` property descriptors](https://bugs.ecmascript.org/show_bug.cgi?id=4247)
 
 - HTML View of the Draft
   - Patches
