@@ -2,7 +2,8 @@
 
 1. Central new language features (in the sense that they are difficult to implement correctly and/or likely to be used heavily)
   - arrow functions
-  - classes & object extensions
+  - ~~classes~~
+  - object extensions
   - iterators & for-of
   - lexical scoping (esp in loops, cross-script, const)
 (I would add destructuring, defaults and friends here, but AFAICT, no VM fully implements them yet, so it will be difficult to author tests. Same with anything related to modules.)
