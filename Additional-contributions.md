@@ -29,7 +29,7 @@ Patch | [1046963002: Remove invalid assertion ](https://codereview.chromium.org/
 Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium.org/1049523003/) | Merged
 Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Under review
 Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Under review
-Issue | Duplicate Class Definition names produce a TypeError, not SyntaxError | Filed [Issue 4008](https://code.google.com/p/v8/issues/detail?id=4008)
+Issue | [Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008) | Filed
 
 
 
