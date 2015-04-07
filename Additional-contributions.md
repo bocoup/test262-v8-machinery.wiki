@@ -30,7 +30,7 @@ Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium
 Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Under review
 Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Merged
 Issue | [4008: Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008) | Invalid
-Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Filed
+Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
 
 
 ## SpiderMonkey
