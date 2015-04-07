@@ -1,5 +1,5 @@
 - Class
-  - Cover more syntax errors defined in https://people.mozilla.org/~jorendorff/es6-draft.html#sec-class-definitions
+  - [x] Cover more syntax errors defined in https://people.mozilla.org/~jorendorff/es6-draft.html#sec-class-definitions
 - Computed Property Names
   - Generator versions of all tests
   - Integer literals as computed property key names: `test/language/computed-property-names/computed-property-names-double-name.js`
