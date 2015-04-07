@@ -2,7 +2,7 @@
 
 1. Central new language features (in the sense that they are difficult to implement correctly and/or likely to be used heavily)
   - arrow functions
-  - ~~classes~~
+  - [x] classes
   - object extensions
   - iterators & for-of
   - lexical scoping (esp in loops, cross-script, const)
