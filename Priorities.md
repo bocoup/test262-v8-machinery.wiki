@@ -1,4 +1,6 @@
-## Stage 1 or 2 ?
+## Stage 2
+
+Andreas' list
 
 1. Central new language features (in the sense that they are difficult to implement correctly and/or likely to be used heavily)
   - arrow functions
