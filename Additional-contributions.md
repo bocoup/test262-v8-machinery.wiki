@@ -34,7 +34,7 @@ Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeE
 Issue | [4010:	Harmony sloppy classes uses wrong error on duplicate declarations](https://code.google.com/p/v8/issues/detail?id=4010) | Filed * 
 Issue | [4018:	Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Filed
 Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
-Issue | [https://code.google.com/p/v8/issues/detail?id=4031&thanks=4031&ts=1429047066](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
+Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
