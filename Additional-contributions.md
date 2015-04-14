@@ -33,6 +33,7 @@ Issue | [4008: Duplicate Class Definition names produce a TypeError, not SyntaxE
 Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
 Issue | [4010:	Harmony sloppy classes uses wrong error on duplicate declarations](https://code.google.com/p/v8/issues/detail?id=4010) | Filed * 
 Issue | [4018:	Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Filed
+Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
