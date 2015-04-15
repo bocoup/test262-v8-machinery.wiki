@@ -66,6 +66,7 @@ Type  | Link                                                           | Status
 Issue | [4206 - 25.2.4: 'name' property omitted from GeneratorInstance](https://bugs.ecmascript.org/show_bug.cgi?id=4206) | Fixed
 Issue | [4210 - 25.1.1.3 - Incorrect parenthesis placement](https://bugs.ecmascript.org/show_bug.cgi?id=4210) | Fixed
 Issue | [4247 - Inconsistent `prototype` property descriptors](https://bugs.ecmascript.org/show_bug.cgi?id=4247) | Fixed
+Issue | [4277 - 14.2.16: Misleading non-normative note](https://bugs.ecmascript.org/show_bug.cgi?id=4277) | Filed
 
 ## HTML View of the Draft
 
