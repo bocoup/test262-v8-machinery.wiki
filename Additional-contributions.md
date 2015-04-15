@@ -22,12 +22,12 @@ Issue | [3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration
 Issue | [3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979) | Rejected (see [ECMAScript bug 4247](https://bugs.ecmascript.org/show_bug.cgi?id=4247))
 Issue | [3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982) | Accepted
 Issue | [3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983) | Accepted
-Issue | [3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986) | Accepted
+Issue | [3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986) | Fixed (via [1051363003](https://codereview.chromium.org/1051363003/))
 Issue | [3991: %Generator% intrinsic incorrectly implemented as a function](https://code.google.com/p/v8/issues/detail?id=3991) | Fixed (via [1062633002](https://codereview.chromium.org/1062633002/))
 Issue | Incorrect use of logical XOR in `Array.prototype.concat` tests (no issue--reported directly to V8 contributor Cait Potter) | Fixed (via [Issue 921683006](https://codereview.chromium.org/921683006/))
 Patch | [1046963002: Remove invalid assertion ](https://codereview.chromium.org/1046963002/) | Merged
 Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium.org/1049523003/) | Merged
-Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Under review
+Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Merged
 Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Merged
 Issue | [4008: Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008) | Invalid
 Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
