@@ -51,7 +51,10 @@ Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should
 Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Filed
 Issue | [1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419) | Filed
-Issue | [1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774) | Filed
+Issue | [1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774) | Invalid \*\*
+
+
+\*\* See bug for further details
 
 ## Test262
 
