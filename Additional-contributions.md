@@ -5,7 +5,7 @@
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Issue | [3895: Array.prototype.find incorrectly skips "holes"](https://code.google.com/p/v8/issues/detail?id=3895&thanks=3895&ts=1424191701) | Accepted
-Issue | [3897: No distinct IteratorPrototype value](https://code.google.com/p/v8/issues/detail?id=3897&thanks=3897&ts=1424212636) | Rejected (duplicate)
+~~Issue~~ | ~~[3897: No distinct IteratorPrototype value](https://code.google.com/p/v8/issues/detail?id=3897&thanks=3897&ts=1424212636)~~ | Rejected (duplicate)
 Issue | [3921: Block scoping tests: "Dynamic lookup from closure" inner function never runs](https://code.google.com/p/v8/issues/detail?id=3921) | Fixed
 Issue | [3932: Block scoping tests: "closure_in_for_cond" in block-for is never called](https://code.google.com/p/v8/issues/detail?id=3932) | Fixed
 Issue | [3938: const bindings in for loop: invalid assignment in next expression](https://code.google.com/p/v8/issues/detail?id=3938) | Fixed
@@ -29,13 +29,13 @@ Patch | [1046963002: Remove invalid assertion ](https://codereview.chromium.org/
 Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium.org/1049523003/) | Merged
 Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Merged
 Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Merged
-Issue | [4008: Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008) | Invalid
-Issue | [4009:	Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
-Issue | [4010:	Harmony sloppy classes uses wrong error on duplicate declarations](https://code.google.com/p/v8/issues/detail?id=4010) | Filed * 
-Issue | [4018:	Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Filed
-Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
-Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
-~~Issue~~ | ~~[4051:	Set.length is 0, not 1](https://code.google.com/p/v8/issues/detail?id=4051)~~ | Closed as dup
+~~Issue~~ | ~~[4008: Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008)~~ | Invalid
+Issue | [4009: Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
+Issue | [4010: Harmony sloppy classes uses wrong error on duplicate declarations](https://code.google.com/p/v8/issues/detail?id=4010) | Filed *
+Issue | [4018: Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Filed
+Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
+Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
+~~Issue~~ | ~~[4051: Set.length is 0, not 1](https://code.google.com/p/v8/issues/detail?id=4051)~~ | Closed as dup
 Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
 Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 
@@ -48,10 +48,10 @@ Type  | Link                                                           | Status
 Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736) | New
 Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532) | New
-Issue | [1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184) | Rejected (invalid)
+~~Issue~~ | ~~[1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184)~~ | Rejected (invalid)
 Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Resolved
-Issue | [1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419) | Duplicate
-Issue | [1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774) | Invalid \*\*
+~~Issue~~ | ~~[1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419)~~ | Rejected (duplicate)
+~~Issue~~ | ~~[1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774)~~ | Invalid \*\*
 
 
 \*\* See bug for further details
