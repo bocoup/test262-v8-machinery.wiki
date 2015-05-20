@@ -36,6 +36,8 @@ Issue | [4018:	Arrow Function used as callbackfn to forEach with explicit thisAr
 Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
 Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 ~~Issue~~ | ~~[4051:	Set.length is 0, not 1](https://code.google.com/p/v8/issues/detail?id=4051)~~ | Closed as dup
+Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
+Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
@@ -47,8 +49,6 @@ Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expre
 Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532) | New
 Issue | [1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184) | Rejected (invalid)
-Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
-Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Resolved
 Issue | [1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419) | Duplicate
 Issue | [1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774) | Invalid \*\*
