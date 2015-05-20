@@ -20,7 +20,7 @@ Issue | [3971: Symbol may not be used as a WeakMap key](https://code.google.com/
 Issue | [3970: Symbol may not be used as a WeakSet entry](https://code.google.com/p/v8/issues/detail?id=3970&thanks=3970&ts=1426617323) | Fixed
 Issue | [3975: Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://code.google.com/p/v8/issues/detail?id=3975&thanks=3975&ts=1426780340) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [3979: Generator instance's `prototype` property descriptor is incorrect](https://code.google.com/p/v8/issues/detail?id=3979) | Rejected (see [ECMAScript bug 4247](https://bugs.ecmascript.org/show_bug.cgi?id=4247))
-Issue | [3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982) | Accepted
+Issue | [3982: Forbidden Extensions on function objects](https://code.google.com/p/v8/issues/detail?id=3982) | Fixed
 Issue | [3983: Incorrect restriction on binding identifiers of function expressions](https://code.google.com/p/v8/issues/detail?id=3983) | Accepted
 Issue | [3986: GeneratorPrototype property descriptors are incorrect](https://code.google.com/p/v8/issues/detail?id=3986) | Fixed (via [1051363003](https://codereview.chromium.org/1051363003/))
 Issue | [3991: %Generator% intrinsic incorrectly implemented as a function](https://code.google.com/p/v8/issues/detail?id=3991) | Fixed (via [1062633002](https://codereview.chromium.org/1062633002/))
@@ -49,8 +49,8 @@ Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mod
 Issue | [1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184) | Rejected (invalid)
 Issue | [4030:	SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
 Issue | [4031:	Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
-Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Filed
-Issue | [1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419) | Filed
+Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Resolved
+Issue | [1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419) | Duplicate
 Issue | [1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774) | Invalid \*\*
 
 
@@ -76,7 +76,7 @@ Issue | [4247 - Inconsistent `prototype` property descriptors](https://bugs.ecma
 Issue | [4277 - 14.2.16: Misleading non-normative note](https://bugs.ecmascript.org/show_bug.cgi?id=4277) | Filed
 Issue | [4315 - Extend Object.is to reject suspicious invocation patterns](https://bugs.ecmascript.org/show_bug.cgi?id=4315) | Filed
 Issue | [4316 - 12.14.5 - Omitted Productions](https://bugs.ecmascript.org/show_bug.cgi?id=4316) | Filed
-Issue | [4334 - Abrupt completion discarded in native collection constructors](https://bugs.ecmascript.org/show_bug.cgi?id=4334) | Filed
+~~Issue~~ | ~~[4334 - Abrupt completion discarded in native collection constructors](https://bugs.ecmascript.org/show_bug.cgi?id=4334)~~ | Rejected (invalid)
 
 ## HTML View of the Draft
 
