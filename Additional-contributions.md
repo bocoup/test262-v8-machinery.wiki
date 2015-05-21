@@ -38,6 +38,8 @@ Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://
 ~~Issue~~ | ~~[4051: Set.length is 0, not 1](https://code.google.com/p/v8/issues/detail?id=4051)~~ | Closed as dup
 Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
 Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
+Issue | [4140: Generator method `prototype` property incorrectly defined as non-writable](https://code.google.com/p/v8/issues/detail?id=4140) | Filed
+Patch | [1153633003: [es6] Define generator prototype as writable prop](https://codereview.chromium.org/1153633003/) | Submitted
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
