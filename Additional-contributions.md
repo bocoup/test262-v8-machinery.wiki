@@ -79,6 +79,7 @@ Issue | [4277 - 14.2.16: Misleading non-normative note](https://bugs.ecmascript.
 Issue | [4315 - Extend Object.is to reject suspicious invocation patterns](https://bugs.ecmascript.org/show_bug.cgi?id=4315) | Filed
 Issue | [4316 - 12.14.5 - Omitted Productions](https://bugs.ecmascript.org/show_bug.cgi?id=4316) | Filed
 ~~Issue~~ | ~~[4334 - Abrupt completion discarded in native collection constructors](https://bugs.ecmascript.org/show_bug.cgi?id=4334)~~ | Rejected (invalid)
+Issue | [4386 - Incorrect reference to internal value](https://bugs.ecmascript.org/show_bug.cgi?id=4386) | Filed
 
 ## HTML View of the Draft
 
