@@ -40,8 +40,8 @@ Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should
 Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 Issue | [4140: Generator method `prototype` property incorrectly defined as non-writable](https://code.google.com/p/v8/issues/detail?id=4140) | Filed
 Patch | [1153633003: [es6] Define generator prototype as writable prop](https://codereview.chromium.org/1153633003/) | Merged
-Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Filed
-Issue | [4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185) | Filed
+Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Fixed
+~~Issue~~ | ~~[4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185)~~ | Closed as dup
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
