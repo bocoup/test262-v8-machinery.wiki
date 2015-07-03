@@ -58,6 +58,7 @@ Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](htt
 ~~Issue~~ | ~~[1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419)~~ | Rejected (duplicate)
 ~~Issue~~ | ~~[1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774)~~ | Invalid \*\*
 Issue | [1166950 - Generator methods incorrectly restricted from use as constructors](https://bugzilla.mozilla.org/show_bug.cgi?id=1166950) | Resolved fixed
+Issue | [1180286 - iterates after Proxy enumerate trap returning a done iterator iterface](https://bugzilla.mozilla.org/show_bug.cgi?id=1180286) | Unconfirmed
 
 \*\* See bug for further details
 
