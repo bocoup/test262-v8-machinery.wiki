@@ -43,6 +43,7 @@ Patch | [1153633003: [es6] Define generator prototype as writable prop](https://
 Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Fixed
 ~~Issue~~ | ~~[4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185)~~ | Closed as dup
 Issue | [4197: Incorrect error type thrown when attempting to create cyclic prototype hierarchies](https://code.google.com/p/v8/issues/detail?id=4197) | Filed
+Issue | [4270 - new Map(iterable) should close the argument iterator after a value is not Object error.](https://code.google.com/p/v8/issues/detail?id=4270) | Filed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
