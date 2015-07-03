@@ -62,8 +62,10 @@ Issue | [1166950 - Generator methods incorrectly restricted from use as construc
 Issue | [1180286 - iterates after Proxy enumerate trap returning a done iterator iterface](https://bugzilla.mozilla.org/show_bug.cgi?id=1180286) | Unconfirmed
 Issue | [1180290 - Set and Map prototype.size accessor get function name should return `get size`](https://bugzilla.mozilla.org/show_bug.cgi?id=1180290) | Unconfirmed
 ~~Issue~~ | ~~[1180294 - Map/Set/WeakMap/WeakSet should throw a TypeError when called without a new target](https://bugzilla.mozilla.org/show_bug.cgi?id=1180294)~~ | Closed as dup \*\*\*
+Issue | [1180306 - new Map(iterable) should close the argument iterator after a value is not Object error](https://bugzilla.mozilla.org/show_bug.cgi?id=1180306) | Unconfirmed
 
 \*\* See bug for further details
+
 \*\*\* Closed as duplicated. Although, the remaining issue got extended from Set only to Set, Map and WeakMap.
 
 ## Test262
