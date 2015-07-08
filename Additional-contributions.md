@@ -106,3 +106,4 @@ Type  | Link                                                           | Status
 Issue | [recast - gh-153: Treat comment objects as reprintable AST nodes](https://github.com/benjamn/recast/issues/153) ([reported via comment](https://github.com/benjamn/recast/pull/152#issuecomment-74110506)) | Fixed
 Issue | [recast - gh-156: Computed Properties losing brackets when printed](https://github.com/benjamn/recast/issues/156) | Fixed
 Patch | [Sweet.js - gh-451: Recognize function declarations](https://github.com/mozilla/sweet.js/pull/451) | Open
+Issue | [es6draft - gh-8: Promise.resolve does not honor `constructor` property](https://github.com/anba/es6draft/issues/8) | Open
