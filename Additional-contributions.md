@@ -107,3 +107,5 @@ Issue | [recast - gh-153: Treat comment objects as reprintable AST nodes](https:
 Issue | [recast - gh-156: Computed Properties losing brackets when printed](https://github.com/benjamn/recast/issues/156) | Fixed
 Patch | [Sweet.js - gh-451: Recognize function declarations](https://github.com/mozilla/sweet.js/pull/451) | Open
 Issue | [es6draft - gh-8: Promise.resolve does not honor `constructor` property](https://github.com/anba/es6draft/issues/8) | Open
+Issue | [joyent / node - gh-25659 VM: Breaking Change in 0.12](https://github.com/joyent/node/issues/25659) | Open
+Patch | [bterlson / test262-harness - gh-39: Avoid errors in inter-process test transmission](https://github.com/bterlson/test262-harness/pull/39) | Open
