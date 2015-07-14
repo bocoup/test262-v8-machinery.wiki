@@ -43,7 +43,7 @@ Patch | [1153633003: [es6] Define generator prototype as writable prop](https://
 Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Fixed
 ~~Issue~~ | ~~[4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185)~~ | Closed as dup
 Issue | [4197: Incorrect error type thrown when attempting to create cyclic prototype hierarchies](https://code.google.com/p/v8/issues/detail?id=4197) | Fixed
-Issue | [4270 - new Map(iterable) should close the argument iterator after a value is not Object error.](https://code.google.com/p/v8/issues/detail?id=4270) | Closed as duplicate
+Issue | [4270 - new Map(iterable) should close the argument iterator after a value is not Object error.](https://code.google.com/p/v8/issues/detail?id=4270) | Closed as dup
 Issue | [4302 - String.prototype.normalize throws RangeError if argument is null](https://code.google.com/p/v8/issues/detail?id=4302) | Filed
 Issue | [4303 - String.prototype.normalize.length is 0](https://code.google.com/p/v8/issues/detail?id=4303) | Filed
 Issue | [4304 - String.prototype.normalize should return abrupt completion from ToString(this) (object or Symbol)](https://code.google.com/p/v8/issues/detail?id=4304) | Filed
@@ -62,8 +62,8 @@ Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](htt
 ~~Issue~~ | ~~[1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419)~~ | Rejected (duplicate)
 ~~Issue~~ | ~~[1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774)~~ | Invalid \*\*
 Issue | [1166950 - Generator methods incorrectly restricted from use as constructors](https://bugzilla.mozilla.org/show_bug.cgi?id=1166950) | Resolved fixed
-Issue | [1180286 - iterates after Proxy enumerate trap returning a done iterator iterface](https://bugzilla.mozilla.org/show_bug.cgi?id=1180286) | Unconfirmed
-Issue | [1180290 - Set and Map prototype.size accessor get function name should return `get size`](https://bugzilla.mozilla.org/show_bug.cgi?id=1180290) | Unconfirmed
+Issue | [1180286 - iterates after Proxy enumerate trap returning a done iterator iterface](https://bugzilla.mozilla.org/show_bug.cgi?id=1180286) | New
+Issue | [1180290 - Set and Map prototype.size accessor get function name should return `get size`](https://bugzilla.mozilla.org/show_bug.cgi?id=1180290) | New
 ~~Issue~~ | ~~[1180294 - Map/Set/WeakMap/WeakSet should throw a TypeError when called without a new target](https://bugzilla.mozilla.org/show_bug.cgi?id=1180294)~~ | Closed as dup \*\*\*
 Issue | [1180306 - new Map(iterable) should close the argument iterator after a value is not Object error](https://bugzilla.mozilla.org/show_bug.cgi?id=1180306) | Unconfirmed
 
