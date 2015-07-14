@@ -42,7 +42,7 @@ Issue | [4140: Generator method `prototype` property incorrectly defined as non-
 Patch | [1153633003: [es6] Define generator prototype as writable prop](https://codereview.chromium.org/1153633003/) | Merged
 Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Fixed
 ~~Issue~~ | ~~[4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185)~~ | Closed as dup
-Issue | [4197: Incorrect error type thrown when attempting to create cyclic prototype hierarchies](https://code.google.com/p/v8/issues/detail?id=4197) | Filed
+Issue | [4197: Incorrect error type thrown when attempting to create cyclic prototype hierarchies](https://code.google.com/p/v8/issues/detail?id=4197) | Fixed
 Issue | [4270 - new Map(iterable) should close the argument iterator after a value is not Object error.](https://code.google.com/p/v8/issues/detail?id=4270) | Closed as duplicate
 Issue | [4302 - String.prototype.normalize throws RangeError if argument is null](https://code.google.com/p/v8/issues/detail?id=4302) | Filed
 Issue | [4303 - String.prototype.normalize.length is 0](https://code.google.com/p/v8/issues/detail?id=4303) | Filed
