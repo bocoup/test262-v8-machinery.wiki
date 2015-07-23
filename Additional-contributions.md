@@ -30,23 +30,21 @@ Patch | [1049523003: Re-write duplicated assertions](https://codereview.chromium
 Patch | [1051363003: Correct property descriptors on GeneratorPrototype](https://codereview.chromium.org/1051363003/) | Merged
 Patch | [1062633002: Re-implement %Generator% intrinsic as an object](https://codereview.chromium.org/1062633002/) | Merged
 ~~Issue~~ | ~~[4008: Duplicate Class Definition names produce a TypeError, not SyntaxError](https://code.google.com/p/v8/issues/detail?id=4008)~~ | Invalid
-Issue | [4009: Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Accepted
+Issue | [4009: Class Definition Evaluation: if heritage is generator throw TypeError](https://code.google.com/p/v8/issues/detail?id=4009) | Fixed
 Issue | [4010: Harmony sloppy classes uses wrong error on duplicate declarations](https://code.google.com/p/v8/issues/detail?id=4010) | Filed *
-Issue | [4018: Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Filed
-Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
-Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
+Issue | [4018: Arrow Function used as callbackfn to forEach with explicit thisArg allowed overridden "this"](https://code.google.com/p/v8/issues/detail?id=4018) | Fixed
+Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Fixed
+Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Fixed
 ~~Issue~~ | ~~[4051: Set.length is 0, not 1](https://code.google.com/p/v8/issues/detail?id=4051)~~ | Closed as dup
-Issue | [4030: SuperCall from within ArrowFunction defined in Constructor should produce a ReferenceError](https://code.google.com/p/v8/issues/detail?id=4030) | Filed
-Issue | [4031: Allow SuperProperty reference from within ArrowFunction](https://code.google.com/p/v8/issues/detail?id=4031) | Filed
 Issue | [4140: Generator method `prototype` property incorrectly defined as non-writable](https://code.google.com/p/v8/issues/detail?id=4140) | Filed
 Patch | [1153633003: [es6] Define generator prototype as writable prop](https://codereview.chromium.org/1153633003/) | Merged
 Issue | [4183: Tagged template incorrectly restricted from CallExpressions](https://code.google.com/p/v8/issues/detail?id=4183) | Fixed
 ~~Issue~~ | ~~[4185: Invalid Identifiers Incorrectly Permitted](https://code.google.com/p/v8/issues/detail?id=4185)~~ | Closed as dup
 Issue | [4197: Incorrect error type thrown when attempting to create cyclic prototype hierarchies](https://code.google.com/p/v8/issues/detail?id=4197) | Fixed
 Issue | [4270 - new Map(iterable) should close the argument iterator after a value is not Object error.](https://code.google.com/p/v8/issues/detail?id=4270) | Closed as dup
-Issue | [4302 - String.prototype.normalize throws RangeError if argument is null](https://code.google.com/p/v8/issues/detail?id=4302) | Filed
+Issue | [4302 - String.prototype.normalize throws RangeError if argument is null](https://code.google.com/p/v8/issues/detail?id=4302) | Fixed
 Issue | [4303 - String.prototype.normalize.length is 0](https://code.google.com/p/v8/issues/detail?id=4303) | Filed
-Issue | [4304 - String.prototype.normalize should return abrupt completion from ToString(this) (object or Symbol)](https://code.google.com/p/v8/issues/detail?id=4304) | Filed
+Issue | [4304 - String.prototype.normalize should return abrupt completion from ToString(this) (object or Symbol)](https://code.google.com/p/v8/issues/detail?id=4304) | Accepted
 Issues | [4311 - Array.prototype[Symbol.iterator].name == 'values'](https://code.google.com/p/v8/issues/detail?id=4311) | Fixed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
