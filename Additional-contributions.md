@@ -47,7 +47,7 @@ Issue | [4270 - new Map(iterable) should close the argument iterator after a val
 Issue | [4302 - String.prototype.normalize throws RangeError if argument is null](https://code.google.com/p/v8/issues/detail?id=4302) | Filed
 Issue | [4303 - String.prototype.normalize.length is 0](https://code.google.com/p/v8/issues/detail?id=4303) | Filed
 Issue | [4304 - String.prototype.normalize should return abrupt completion from ToString(this) (object or Symbol)](https://code.google.com/p/v8/issues/detail?id=4304) | Filed
-Issues | [4311 - Array.prototype`[Symbol.iterator`].name == 'values'](https://code.google.com/p/v8/issues/detail?id=4311) | Fixed
+Issues | [4311 - Array.prototype[Symbol.iterator].name == 'values'](https://code.google.com/p/v8/issues/detail?id=4311) | Fixed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
