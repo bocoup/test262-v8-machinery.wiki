@@ -4,7 +4,7 @@
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Issue | [3895: Array.prototype.find incorrectly skips "holes"](https://code.google.com/p/v8/issues/detail?id=3895&thanks=3895&ts=1424191701) | Accepted
+Issue | [3895: Array.prototype.find incorrectly skips "holes"](https://code.google.com/p/v8/issues/detail?id=3895&thanks=3895&ts=1424191701) | Fixed
 ~~Issue~~ | ~~[3897: No distinct IteratorPrototype value](https://code.google.com/p/v8/issues/detail?id=3897&thanks=3897&ts=1424212636)~~ | Rejected (duplicate)
 Issue | [3921: Block scoping tests: "Dynamic lookup from closure" inner function never runs](https://code.google.com/p/v8/issues/detail?id=3921) | Fixed
 Issue | [3932: Block scoping tests: "closure_in_for_cond" in block-for is never called](https://code.google.com/p/v8/issues/detail?id=3932) | Fixed
