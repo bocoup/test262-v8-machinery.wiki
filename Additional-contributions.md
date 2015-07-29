@@ -57,7 +57,7 @@ Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expre
 Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532) | New
 ~~Issue~~ | ~~[1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184)~~ | Rejected (invalid)
-Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Resolved
+Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](https://bugzilla.mozilla.org/show_bug.cgi?id=1155900) | Resolved fixed
 ~~Issue~~ | ~~[1157419 - Elision following AssignmentRestElement should not be permitted](https://bugzilla.mozilla.org/show_bug.cgi?id=1157419)~~ | Rejected (duplicate)
 ~~Issue~~ | ~~[1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774)~~ | Invalid \*\*
 Issue | [1166950 - Generator methods incorrectly restricted from use as constructors](https://bugzilla.mozilla.org/show_bug.cgi?id=1166950) | Resolved fixed
