@@ -94,7 +94,7 @@ Issue | [4316 - 12.14.5 - Omitted Productions](https://bugs.ecmascript.org/show_
 ~~Issue~~ | ~~[4334 - Abrupt completion discarded in native collection constructors](https://bugs.ecmascript.org/show_bug.cgi?id=4334)~~ | Rejected (invalid)
 Issue | [4380 - 9.5.5 \[\[GetOwnProperty\]\] (P): Unnecessary call to ToBoolean](https://bugs.ecmascript.org/show_bug.cgi?id=4380) | Fixed
 Issue | [4386 - Incorrect reference to internal value](https://bugs.ecmascript.org/show_bug.cgi?id=4386) | Fixed
-Issue | [4391 - 19.1.2.1 Object.assign unnecessary step](https://bugs.ecmascript.org/show_bug.cgi?id=4391) | Filed
+Issue | [4391 - 19.1.2.1 Object.assign unnecessary step](https://bugs.ecmascript.org/show_bug.cgi?id=4391) | Fixed
 Issue | [4425 - 21.1.3.18 Typo: "searchStr" vs "searchString"](https://bugs.ecmascript.org/show_bug.cgi?id=4425) | Filed
 
 ## HTML View of the Draft
