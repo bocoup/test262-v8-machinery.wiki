@@ -96,6 +96,7 @@ Issue | [4380 - 9.5.5 \[\[GetOwnProperty\]\] (P): Unnecessary call to ToBoolean]
 Issue | [4386 - Incorrect reference to internal value](https://bugs.ecmascript.org/show_bug.cgi?id=4386) | Fixed
 Issue | [4391 - 19.1.2.1 Object.assign unnecessary step](https://bugs.ecmascript.org/show_bug.cgi?id=4391) | Fixed
 Issue | [4425 - 21.1.3.18 Typo: "searchStr" vs "searchString"](https://bugs.ecmascript.org/show_bug.cgi?id=4425) | Filed
+Issue | [4434 - 21.2.5.11 RegExp.prototype [ @@split ]: Missing Boundary Check](https://bugs.ecmascript.org/show_bug.cgi?id=4434) | Filed
 
 ## HTML View of the Draft
 
@@ -114,3 +115,4 @@ Issue | [es6draft - gh-8: Promise.resolve does not honor `constructor` property]
 Issue | [joyent / node - gh-25659 VM: Breaking Change in 0.12](https://github.com/joyent/node/issues/25659) | Open
 Patch | [bterlson / test262-harness - gh-39: Avoid errors in inter-process test transmission](https://github.com/bterlson/test262-harness/pull/39) | Open
 ~~Issue~~ | ~~[es6draft - gh-9: Function `name` property incorrectly derived from description-less Symbol](https://github.com/anba/es6draft/issues/9)~~ | Invalid
+Issue | [es6draft - gh-11: Misbehaving RegExp-likes can crash the VM](https://github.com/anba/es6draft/issues/11) | Open
