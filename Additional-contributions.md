@@ -116,3 +116,4 @@ Issue | [joyent / node - gh-25659 VM: Breaking Change in 0.12](https://github.co
 Patch | [bterlson / test262-harness - gh-39: Avoid errors in inter-process test transmission](https://github.com/bterlson/test262-harness/pull/39) | Open
 ~~Issue~~ | ~~[es6draft - gh-9: Function `name` property incorrectly derived from description-less Symbol](https://github.com/anba/es6draft/issues/9)~~ | Invalid
 Issue | [es6draft - gh-11: Misbehaving RegExp-likes can crash the VM](https://github.com/anba/es6draft/issues/11) | Open
+Issue | [es6draft - gh-12: Incorrect Function Length](https://github.com/anba/es6draft/issues/12) | Open
