@@ -77,7 +77,7 @@ Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Issue | [gh-144: ES6-specific tests with an es5id?](https://github.com/tc39/test262/issues/144) | Fixed
 Issue | [gh-150: "Test Case Names" in CONTRIBUTING.md appears out of date](https://github.com/tc39/test262/issues/150) | Fixed
-Issue | [gh-156: compareArray is wrong](https://github.com/tc39/test262/issues/156) | Open
+Issue | [gh-156: compareArray is wrong](https://github.com/tc39/test262/issues/156) | Fixed
 Patch | [gh-148: Update front matter to include eithe es5id or es6id where missing. Closes gh-144 #148](https://github.com/tc39/test262/pull/148) | Merged
 Patch | [gh-151: Contributing: updates the Test Case Names section. Closes gh-150](https://github.com/tc39/test262/pull/151) | Merged
 
