@@ -62,7 +62,7 @@ Issue | [1155900 - TypeError not thrown for invalid ObjectAssignmentPattern](htt
 ~~Issue~~ | ~~[1157774 - Set.prototype.forEach default "this" should be undefined, not global object](https://bugzilla.mozilla.org/show_bug.cgi?id=1157774)~~ | Invalid \*\*
 Issue | [1166950 - Generator methods incorrectly restricted from use as constructors](https://bugzilla.mozilla.org/show_bug.cgi?id=1166950) | Resolved fixed
 Issue | [1180286 - iterates after Proxy enumerate trap returning a done iterator iterface](https://bugzilla.mozilla.org/show_bug.cgi?id=1180286) | New
-Issue | [1180290 - Set and Map prototype.size accessor get function name should return `get size`](https://bugzilla.mozilla.org/show_bug.cgi?id=1180290) | New
+Issue | [1180290 - Set and Map prototype.size accessor get function name should return `get size`](https://bugzilla.mozilla.org/show_bug.cgi?id=1180290) | Resolved fixed
 ~~Issue~~ | ~~[1180294 - Map/Set/WeakMap/WeakSet should throw a TypeError when called without a new target](https://bugzilla.mozilla.org/show_bug.cgi?id=1180294)~~ | Closed as dup \*\*\*
 Issue | [1180306 - new Map(iterable) should close the argument iterator after a value is not Object error](https://bugzilla.mozilla.org/show_bug.cgi?id=1180306) | Unconfirmed
 Issue | [1187502 - Function parameters are incorrectly initialized prior to binding](https://bugzilla.mozilla.org/show_bug.cgi?id=1187502) | New
