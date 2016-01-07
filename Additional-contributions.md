@@ -53,7 +53,7 @@ Issues | [4311 - Array.prototype[Symbol.iterator].name == 'values'](https://code
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736) | New
+Issue | [1138736 - Invalid const binding reassignment in for loop's "next" expression should be TypeError, not Syntax Error](https://bugzilla.mozilla.org/show_bug.cgi?id=1138736) | Resolved (fixed at [1215341](https://bugzilla.mozilla.org/show_bug.cgi?id=1215341))
 Issue | [1145191 - Incorrect restriction on BindingIdentifier of FunctionDeclaration](https://bugzilla.mozilla.org/show_bug.cgi?id=1145191) | Contested (see [ECMAScript bug 4243](https://bugs.ecmascript.org/show_bug.cgi?id=4243))
 Issue | [1146532 - Incorrect interpretation of FutureReservedWords in sloppy mode](https://bugzilla.mozilla.org/show_bug.cgi?id=1146532) | New
 ~~Issue~~ | ~~[1150184 - Incorrect application of restriction on octal escape sequences](https://bugzilla.mozilla.org/show_bug.cgi?id=1150184)~~ | Rejected (invalid)
