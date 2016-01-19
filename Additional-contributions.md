@@ -46,6 +46,8 @@ Issue | [4302 - String.prototype.normalize throws RangeError if argument is null
 Issue | [4303 - String.prototype.normalize.length is 0](https://code.google.com/p/v8/issues/detail?id=4303) | Confirmed
 Issue | [4304 - String.prototype.normalize should return abrupt completion from ToString(this) (object or Symbol)](https://code.google.com/p/v8/issues/detail?id=4304) | Accepted
 Issue | [4311 - Array.prototype[Symbol.iterator].name == 'values'](https://code.google.com/p/v8/issues/detail?id=4311) | Fixed
+Issue | [Expression incorrectly allowed in `for..of` head's AssignmentExpression position]() | Unconfirmed
+Patch | [1602823003: [parser] Disallow Expression in for..of statements](https://codereview.chromium.org/1602823003/) | Under review
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
