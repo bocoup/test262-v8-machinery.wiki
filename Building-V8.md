@@ -1,23 +1,6 @@
 The documentation to build v8 is not well sorted, so here's a fast step by step guide to keep track until v8 is up and running in your system.
 
-> Notice this guide doesn't include the steps to build v8 on a Windows system.
-
-First, clone chromium depot_tools and set the given folder to your PATH.
-
-```bash
-$ git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git
-$ export PATH=`pwd`/depot_tools:"$PATH"
-```
-
-It's also good to include this export statement at .bashrc replacing \`pwd\` with your `pwd` return. Just try the `pwd` command if you didn't heard of it before.
-
-Now fetch the v8 source. It might take more than 1 minute.
-
-```bash
-$ fetch v8
-```
-
-At this point, if you use Mac OS, open your Activity Monitor, click on `Window` on the context menu and then on `CPU Usage` to track your cores usage.
+Get depot_tools and fetch v8, instructions here: https://chromium.googlesource.com/v8/v8/
 
 Now build your v8 and replace CORES but the n of cores you want to use for the build. Max is the total cores you have. (e.g.: `make native -j 4`.
 
@@ -31,11 +14,8 @@ This process might take more than 5 minutes. Get a coffee.
 After it's done, you'll be able to find the built *v8 for development* `d8` bin at `out/native`.
 
 ```bash
-$ cd out/native
-$ ls d8
-d8
+$ ./out/native/d8
 ```
-
 From this point you can already just run d8 and play with it.
 
 ```bash
