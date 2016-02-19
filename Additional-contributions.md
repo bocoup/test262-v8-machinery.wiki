@@ -48,7 +48,7 @@ Issue | [4304 - String.prototype.normalize should return abrupt completion from 
 Issue | [4311 - Array.prototype[Symbol.iterator].name == 'values'](https://code.google.com/p/v8/issues/detail?id=4311) | Fixed
 Issue | [Expression incorrectly allowed in `for..of` head's AssignmentExpression position](https://bugs.chromium.org/p/v8/issues/detail?id=4692) | Fixed
 Patch | [1602823003: [parser] Disallow Expression in for..of statements](https://codereview.chromium.org/1602823003/) | Merged
-Issue | [4759 - Rest element does not accept valid user-defined iterables](https://bugs.chromium.org/p/v8/issues/detail?id=4759) | Unconfirmed
+Issue | [4759 - Rest element does not accept valid user-defined iterables](https://bugs.chromium.org/p/v8/issues/detail?id=4759) | Confirmed
 Patch | [1704533002: Support rest element pattern with user-defined iterable](https://codereview.chromium.org/1704533002/) | Under review
 Issue | [4767 - Keyword Incorrectly Permitted in Module Code](https://bugs.chromium.org/p/v8/issues/detail?id=4767) | Unconfirmed
 
