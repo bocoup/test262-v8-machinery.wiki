@@ -51,6 +51,7 @@ Patch | [1602823003: [parser] Disallow Expression in for..of statements](https:/
 Issue | [4759 - Rest element does not accept valid user-defined iterables](https://bugs.chromium.org/p/v8/issues/detail?id=4759) | Confirmed
 Patch | [1704533002: Support rest element pattern with user-defined iterable](https://codereview.chromium.org/1704533002/) | Under review
 Issue | [4767 - Keyword Incorrectly Permitted in Module Code](https://bugs.chromium.org/p/v8/issues/detail?id=4767) | Unconfirmed
+Issue | [4973 - NonOctalDecimalIntegerLiteral incorrectly permitted in strict mode code](https://bugs.chromium.org/p/v8/issues/detail?id=4973) | Unconfirmed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
