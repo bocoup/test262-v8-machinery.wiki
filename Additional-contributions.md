@@ -54,6 +54,7 @@ Issue | [4767 - Keyword Incorrectly Permitted in Module Code](https://bugs.chrom
 Issue | [4973 - NonOctalDecimalIntegerLiteral incorrectly permitted in strict mode code](https://bugs.chromium.org/p/v8/issues/detail?id=4973) | Unconfirmed
 Issue | [4988 - ArraySpeciesCreate does not convert negative zero](https://bugs.chromium.org/p/v8/issues/detail?id=4988) | Unconfirmed
 Patch | [1950073002: Convert negative zero in ArraySpeciesCreate](https://codereview.chromium.org/1950073002/) | Under review
+Issue | [4996 - NaN value canonicalized inconsistently](https://bugs.chromium.org/p/v8/issues/detail?id=4996) | Unconfirmed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
