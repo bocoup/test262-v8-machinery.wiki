@@ -75,6 +75,7 @@ Issue | [1180290 - Set and Map prototype.size accessor get function name should 
 ~~Issue~~ | ~~[1180294 - Map/Set/WeakMap/WeakSet should throw a TypeError when called without a new target](https://bugzilla.mozilla.org/show_bug.cgi?id=1180294)~~ | Closed as dup \*\*\*
 Issue | [1180306 - new Map(iterable) should close the argument iterator after a value is not Object error](https://bugzilla.mozilla.org/show_bug.cgi?id=1180306) | New
 Issue | [1187502 - Function parameters are incorrectly initialized prior to binding](https://bugzilla.mozilla.org/show_bug.cgi?id=1187502) | New
+Issue | [1271646 - NaN value canonicalized inconsistently](https://bugzilla.mozilla.org/show_bug.cgi?id=1271646) | New
 
 \*\* See bug for further details
 
