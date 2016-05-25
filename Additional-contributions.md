@@ -56,6 +56,8 @@ Issue | [4988 - ArraySpeciesCreate does not convert negative zero](https://bugs.
 Patch | [1950073002: Convert negative zero in ArraySpeciesCreate](https://codereview.chromium.org/1950073002/) | Under review
 Issue | [4996 - NaN value canonicalized inconsistently](https://bugs.chromium.org/p/v8/issues/detail?id=4996) | Unconfirmed
 Issue | [5011 - Incorrect intrinsic default prototype for generator functions](https://bugs.chromium.org/p/v8/issues/detail?id=5011) | Unconfirmed
+Issue | [5045 - HTML comments are enabled in module code (violating spec)](https://bugs.chromium.org/p/v8/issues/detail?id=5045) | Confirmed
+Patch | [2009963002 [modules] Disable HTML-like comments](https://codereview.chromium.org/2009963002/) | Under review
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
