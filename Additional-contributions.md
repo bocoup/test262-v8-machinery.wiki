@@ -111,6 +111,45 @@ Issue | [4386 - Incorrect reference to internal value](https://bugs.ecmascript.o
 Issue | [4391 - 19.1.2.1 Object.assign unnecessary step](https://bugs.ecmascript.org/show_bug.cgi?id=4391) | Fixed
 Issue | [4425 - 21.1.3.18 Typo: "searchStr" vs "searchString"](https://bugs.ecmascript.org/show_bug.cgi?id=4425) | Filed
 Issue | [4434 - 21.2.5.11 RegExp.prototype [ @@split ]: Missing Boundary Check](https://bugs.ecmascript.org/show_bug.cgi?id=4434) | Filed
+~~Issue~~ | ~~[gh-299: Possibly-unreachable specification text](https://github.com/tc39/ecma262/issues/299)~~ | Duplicate
+~~Patch~~ | ~~[gh-304: Correct argument in invocation of UpdateEmpty](https://github.com/tc39/ecma262/pull/304) | Invalid
+Issue | [gh-305: %TypedArray% constructor calling super](https://github.com/tc39/ecma262/issues/305) | Fixed
+Patch | [gh-306: Fix TypedArray constructor name definition](https://github.com/tc39/ecma262/pull/306) | Merged
+Patch | [gh-313: %TypedArray% constructor simplification](https://github.com/tc39/ecma262/pull/313) | Merged
+~~Patch~~ | ~~[gh-319: Standardize a RangeError for call stack overflow](https://github.com/tc39/ecma262/pull/319)~~ | Won't fix
+Patch | [gh-336: Replaced unused variables with Perform keyword](https://github.com/tc39/ecma262/pull/336) | Merged
+~~Patch~~ | ~~[gh-337: Remove detached buffer](https://github.com/tc39/ecma262/pull/337)~~ | Invalid
+~~Patch~~ | ~~[gh-349: Fix TypedArrays.prototype.constructor reference](https://github.com/tc39/ecma262/pull/349)~~ | Invalid
+Patch | [gh-399: [editorial] Rename "Bound Function Exotic Object"](https://github.com/tc39/ecma262/pull/399) | Merged
+Patch | [gh-405: Normative: account for possible abrupt completion](https://github.com/tc39/ecma262/pull/405) | Merged
+Patch | [gh-408: Editorial: Correct typo](https://github.com/tc39/ecma262/pull/408) | Merged
+Patch | [gh-409: Change grammar for positive integer assertions](https://github.com/tc39/ecma262/pull/409) | Merged
+Patch | [gh-410: Normalize TypedArray, ArrayBuffer and DataView constructors](https://github.com/tc39/ecma262/pull/410) | Under review
+Patch | [gh-411: Remove interoperability between TypedArrays and DataView instances](https://github.com/tc39/ecma262/pull/411) | Merged
+Patch | ~~[gh-412: Remove unnecessary step on %ArrayIteratorPrototype%.next](https://github.com/tc39/ecma262/pull/412)~~ | Won't fix
+~~Patch~~ | ~~[gh-417: Editorial: Fully Specify ModuleRequests](https://github.com/tc39/ecma262/pull/417)~~ | Invalid
+Patch | [gh-456: [editorial] Remove unreachable branch](https://github.com/tc39/ecma262/pull/456) | Merged
+Patch | [gh-460: [normative] Limit application of Annex B extension](https://github.com/tc39/ecma262/pull/460) | Merged
+Patch | [gh-465: Add missing ! on Integer Indexed's [[DefineOwnProperty]] step](https://github.com/tc39/ecma262/pull/465) | Merged
+Patch | [gh-466: Remove unnecessary step on Integer Indexed's [[DefineOwnProperty]]](https://github.com/tc39/ecma262/pull/466) | Merged
+Patch | [gh-476: [editorial] Assert normal completion value](https://github.com/tc39/ecma262/pull/476) | Merged
+Patch | [gh-485: [normative] Prevent module binding "rescuing"](https://github.com/tc39/ecma262/pull/485) | Merged (indirectly)
+Patch | [gh-488: [editorial] Document invariant more consistently](https://github.com/tc39/ecma262/pull/488) | Merged
+Patch | [gh-490: [editorial] Remove unreachable method](https://github.com/tc39/ecma262/pull/490) | Merged (indirectly)
+Patch | [gh-505: [editorial] Insert omitted parameter](https://github.com/tc39/ecma262/pull/505) | Merged
+Patch | [gh-507: [editorial] Assert normal completion value](https://github.com/tc39/ecma262/pull/507) | Merged
+Patch | [gh-510: [editorial] Specify order of module namespace keys](https://github.com/tc39/ecma262/pull/510) | Merged
+Issue | [gh-524: Missing UpdateExpression](https://github.com/tc39/ecma262/issues/524) | Fixed
+Patch | [gh-542: [editorial] Document algorithm modification](https://github.com/tc39/ecma262/pull/542) | Merged
+~~Patch~~ | ~~[gh-547: [normative] Promote consistent scoping for classes](https://github.com/tc39/ecma262/pull/547)~~ | Invalid
+Patch | [gh-553: TypedArrays slice set operation does not throw](https://github.com/tc39/ecma262/pull/553) | Merged
+Patch | [gh-557: Fix binary32/64 NaN formats in SetValueInBuffer](https://github.com/tc39/ecma262/pull/557) | Merged
+Patch | [gh-558: Editorial: Optimize _if_ order in TypedArray#set](https://github.com/tc39/ecma262/pull/558) | Merged
+Patch | [gh-559: [normative] Specify char case of `escape` output](https://github.com/tc39/ecma262/pull/559) | Merged
+Patch | [gh-563: [editorial] Remove tautological condition](https://github.com/tc39/ecma262/pull/563) | Merged
+Patch | [gh-565: Normative: Return this on %TypedArray%.prototype.set](https://github.com/tc39/ecma262/pull/565) | Won't fix
+Patch | [gh-576: [editorial] Correct typos](https://github.com/tc39/ecma262/pull/576) | Under review
+Patch | [gh-579: [editorial] Assert normal completion value](https://github.com/tc39/ecma262/pull/579) | Under review
 
 ## HTML View of the Draft
 
