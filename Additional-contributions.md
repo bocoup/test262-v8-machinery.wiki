@@ -59,6 +59,7 @@ Issue | [4996 - NaN value canonicalized inconsistently](https://bugs.chromium.or
 Issue | [5011 - Incorrect intrinsic default prototype for generator functions](https://bugs.chromium.org/p/v8/issues/detail?id=5011) | Fixed
 Issue | [5045 - HTML comments are enabled in module code (violating spec)](https://bugs.chromium.org/p/v8/issues/detail?id=5045) | Confirmed
 Patch | [2009963002 [modules] Disable HTML-like comments](https://codereview.chromium.org/2009963002/) | Under review
+Issue | [5064 - Preparser does not restrict duplicate parameters in arrow functions](https://bugs.chromium.org/p/v8/issues/detail?id=5064) | Unconfirmed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
