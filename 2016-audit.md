@@ -20,8 +20,8 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] Additional uses of @@toPrimitive
-  - [ ] Additional uses of IsArray (bug in SpiderMonkey)
+  - [ ] Additional uses of @@toPrimitive [gh-666](https://github.com/tc39/test262/pull/666)
+  - [ ] Additional uses of IsArray (bug in SpiderMonkey) [gh-667](https://github.com/tc39/test262/pull/667)
 - Untestable language
   - (none discovered)
 
