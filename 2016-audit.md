@@ -39,9 +39,9 @@ Status: not yet begun
     - creating a deletable binding within a `with` statement (verify property
       descriptor)
 - Untestable language
-  - Object Environment Records: I don't think CreateMutableBinding or
-    InitializeBinding can be tested without a global object that is a Proxy
-    (`with` statement is out because `var` statements use PutValue)
+  - Object Environment Records: CreateMutableBinding and InitializeBinding may
+    not be testable without a global object that is a Proxy (`with` statement
+    is not a vector because `var` statements use PutValue)
 
 ## 12 ECMAScript Language: Expressions
 
