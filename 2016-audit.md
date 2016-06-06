@@ -27,6 +27,8 @@ Status: review complete
 
 ## 8 Executable Code and Execution Contexts
 
+Status: not yet begun
+
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
