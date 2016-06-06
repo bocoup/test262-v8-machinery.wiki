@@ -55,6 +55,17 @@ Status: not yet begun
 - untestable language
   - (none discovered)
 
+## 14 ECMAScript Language: Functions and Classes
+
+Status: not yet begun
+
+- spec bugs/editorial changes
+  - (none)
+- coverage holes
+  - [ ] 14.4.14 - YieldExpression (especially delegating yield)
+- untestable language
+  - (none discovered)
+
 ## 24 Structured Data
 
 Status: not yet begun
