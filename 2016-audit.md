@@ -39,14 +39,14 @@ Status: review complete
     - creating a deletable binding within a `with` statement (verify property
       descriptor)
   - [ ] 8.1.2.1 - error thrown during HasBinding check
-- Untestable language
+- Notes
   - Object Environment Records: CreateMutableBinding and InitializeBinding may
     not be testable without a global object that is a Proxy (`with` statement
     is not a vector because `var` statements use PutValue)
 
 ## 9 Ordinary and Exotic Objects Behaviours
 
-Status: in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - [ ] Various typos
@@ -68,8 +68,13 @@ Status: in progress
   - [ ] [9.4.1.2
     [[Construct]]][https://tc39.github.io/ecma262/#sec-bound-function-exotic-objects-construct-argumentslist-newtarget]
     overriding the NewTarget when constructing a bound function
-- Untestable language
-  - (none discovered)
+  - [ ] [9.4.3.1
+    [[GetOwnProperty]]](https://tc39.github.io/ecma262/#sec-string-exotic-objects-getownproperty-p)
+    Property descriptor for numeric indices
+- Notes
+  - Tests for arguments objects could use re-organizing. There are dedicated
+    "mapped" and "unmapped" sub-directories, but many tests are not placed in
+    either
 
 ## 12 ECMAScript Language: Expressions
 
