@@ -10,8 +10,8 @@ Status: review complete
   - [ ] Realms test for Proxy's [[DefineOwnProperty]] trap (SM fails, V8
     passes)
   - [ ] Data Block byte initialization
-- Untestable language
-  - (none discovered)
+- Notes
+  - (none)
 
 ## 7 Abstract Operations
 
@@ -22,8 +22,8 @@ Status: review complete
 - Coverage holes
   - [ ] Additional uses of @@toPrimitive [gh-666](https://github.com/tc39/test262/pull/666)
   - [ ] Additional uses of IsArray (bug in SpiderMonkey) [gh-667](https://github.com/tc39/test262/pull/667)
-- Untestable language
-  - (none discovered)
+- Notes
+  - (none)
 
 ## 8 Executable Code and Execution Contexts
 
@@ -80,33 +80,33 @@ Status: review complete
 
 Status: not yet begun
 
-- spec bugs/editorial changes
+- Spec bugs/editorial changes
   - (none)
-- coverage holes
+- Coverage holes
   - [ ] 12.3.4.1 - `this` value of callexpression inside a `with` statement
     body
-- untestable language
-  - (none discovered)
+- Notes
+  - (none)
 
 ## 14 ECMAScript Language: Functions and Classes
 
 Status: not yet begun
 
-- spec bugs/editorial changes
+- Spec bugs/editorial changes
   - (none)
-- coverage holes
+- Coverage holes
   - [ ] 14.4.14 - YieldExpression (especially delegating yield)
-- untestable language
-  - (none discovered)
+- Notes
+  - (none)
 
 ## 24 Structured Data
 
 Status: not yet begun
 
-- spec bugs/editorial changes
+- Spec bugs/editorial changes
   - (none)
-- coverage holes
+- Coverage holes
   - [ ] 24.3.1.1 - Abrupt completions from abstract operations and internal
     methods
-- untestable language
-  - (none discovered)
+- Notes
+  - (none)
