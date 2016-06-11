@@ -76,15 +76,91 @@ Status: review complete
     "mapped" and "unmapped" sub-directories, but many tests are not placed in
     either
 
-## 12 ECMAScript Language: Expressions
+## 10 ECMAScript Language: Source Code
 
-Status: not yet begun
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] 12.3.4.1 - `this` value of callexpression inside a `with` statement
-    body
+  - [ ] [10.1 Source Text](https://tc39.github.io/ecma262/#sec-source-text) -
+    UTF16Encoding and UTF16Decode throughout the spec; basically, surrogate
+    pairs support.
+    - [ ] decodeURI, decodeURIComponent, encodeURI, encodeURIComponent
+    - [x] String.prototype.codePointAt
+    - [x] RegExp literal
+    - [ ] Identifier names
+    - [ ] String literals
+    - [ ] Template literals
+    - [ ] String.prototype.toLowerCase
+- Notes
+  - (none)
+
+## 11 ECMAScript Language: Lexical Grammar
+
+Status: review complete
+
+- Spec bugs/editorial changes
+  - Minor typo
+- Coverage holes
+- Notes
+  - Only superficial verification of literal values conducted; a more thorough
+    review of may find coverage holes, but given the history of these features,
+    it seems unlikely to be an efficient use of our time
+
+## 12 ECMAScript Language: Expressions
+
+Status: review complete
+
+- Spec bugs/editorial changes
+  - HasComputedPropertyKey looks to be superfluous. We're proposing it's
+    removal here: https://github.com/tc39/ecma262/pull/605
+- Coverage holes
+  - [ ] [12.2.1.5 Static Semantics:
+    IsValidSimpleAssignmentTarget](https://tc39.github.io/ecma262/#sec-semantics-static-semantics-isvalidsimpleassignmenttarget)
+    negative syntax test for recursive application through cover grammar (e.g.
+    `([]) = []`)
+  - [ ] [12.3.4 Function
+    Calls](https://tc39.github.io/ecma262/#sec-function-calls) honoring
+    WithBaseObject (`this` value of CallExpression inside a `with` statement)
+  - [ ] [12.2.5.2Runtime Semantics:
+    ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
+    "spread element" (we only have tests for spread in function call positions)
+  - [ ] [12.2.6.1 Static Semantics: Early
+    Errors](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
+    early error for CoverInitializedName (e.g. `({ a = 1 })`)
+  - [ ] [12.3.5 The super Keyword](https://tc39.github.io/ecma262/#sec-super-keyword)
+    Coverage here is very light, and organized inconsistently. Instead of
+    `language/statements/class/super/`, we need `language/expressions/super/`.
+  - [ ] [12.3.8 Meta Properties](https://tc39.github.io/ecma262/#sec-meta-properties)
+    We have tests for use of `new.target` from within an arrow function (which
+    is probably the most interesting case), but we should have test for
+    mainline usages, as well. Note that since the expression simply returns the
+    result of the GetNewTarget abstract operation, we are implicitly testing it
+    through a number of other tests that use that abstract operation.
+  - [ ] [12.14Conditional Operator ( ? :
+    )](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
+    usage of `in` operator
+  - [ ] [13.4Empty
+    Statement](https://tc39.github.io/ecma262/#sec-empty-statement) Completion
+    value
+  - [ ] Explicitly disallowing labelled function declarations in non-strict
+    code while AnnexB (B.3.2) is applied
+  - [ ] [13.7 Iteration
+    Statements](https://tc39.github.io/ecma262/#sec-empty-statement) correct
+    parsing/execution of `let[` in head of `for` statements
+- Notes
+  - (none)
+
+## 13ECMAScript Language: Statements and Declarations
+
+Status: in progress
+
+- Spec bugs/editorial changes
+  - Missing Annex B coverage due to omission in documentation of that
+    extension. We've offered a correction here:
+    https://github.com/tc39/ecma262/pull/607
+- Coverage holes
 - Notes
   - (none)
 
@@ -93,9 +169,26 @@ Status: not yet begun
 Status: not yet begun
 
 - Spec bugs/editorial changes
-  - (none)
+  - Minor typo
 - Coverage holes
   - [ ] 14.4.14 - YieldExpression (especially delegating yield)
+  - [ ] [12.3.3.1.1 Runtime Semantics:
+    EvaluateNew](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
+    realm of TypeError thrown when applied to a non-constructor function
+- Notes
+  - (none)
+
+## 15 ECMAScript Language: Scripts and Modules
+
+Status: not yet begun
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - [ ]
+    [15.1.1Static Semantics: Early
+    Errors](https://tc39.github.io/ecma262/#sec-scripts-static-semantics-early-errors)
+    `new.target` used in eval code
 - Notes
   - (none)
 
