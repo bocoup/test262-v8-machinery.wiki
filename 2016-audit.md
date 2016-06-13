@@ -138,9 +138,28 @@ Status: review complete
     mainline usages, as well. Note that since the expression simply returns the
     result of the GetNewTarget abstract operation, we are implicitly testing it
     through a number of other tests that use that abstract operation.
+  - [ ] [12.5.3 The delete
+    Operator](https://tc39.github.io/ecma262/#sec-delete-operator)
+    ReferenceError from deleting a SuperReference
   - [ ] [12.14Conditional Operator ( ? :
     )](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
     usage of `in` operator
+- Notes
+  - (none)
+
+## 13ECMAScript Language: Statements and Declarations
+
+Status: review complete
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - Missing Annex B coverage due to omission in documentation of that
+    extension. We've offered a correction here:
+    https://github.com/tc39/ecma262/pull/607
+  - [ ] [13.12 The switch
+    Statement](https://tc39.github.io/ecma262/#sec-iteration-statements)
+    - early errors (duplicate declarations/re-declarations in CaseBlock)
   - [ ] [13.4Empty
     Statement](https://tc39.github.io/ecma262/#sec-empty-statement) Completion
     value
@@ -149,18 +168,9 @@ Status: review complete
   - [ ] [13.7 Iteration
     Statements](https://tc39.github.io/ecma262/#sec-empty-statement) correct
     parsing/execution of `let[` in head of `for` statements
-- Notes
-  - (none)
-
-## 13ECMAScript Language: Statements and Declarations
-
-Status: in progress
-
-- Spec bugs/editorial changes
-  - Missing Annex B coverage due to omission in documentation of that
-    extension. We've offered a correction here:
-    https://github.com/tc39/ecma262/pull/607
-- Coverage holes
+  - [ ] [13.13 Labelled
+    Statements](https://tc39.github.io/ecma262/#sec-labelled-statements) does
+    not recognize "continue" completions
 - Notes
   - (none)
 
