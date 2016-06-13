@@ -115,6 +115,9 @@ Status: review complete
 - Spec bugs/editorial changes
   - HasComputedPropertyKey looks to be superfluous. We're proposing it's
     removal here: https://github.com/tc39/ecma262/pull/605
+  - Substitutional expressions for tagged templates are evaluated, but
+    subsequent Reference values are never retrieved. We submitted this patch to
+    address that: https://github.com/tc39/ecma262/pull/609
 - Coverage holes
   - [ ] [12.2.1.5 Static Semantics:
     IsValidSimpleAssignmentTarget](https://tc39.github.io/ecma262/#sec-semantics-static-semantics-isvalidsimpleassignmenttarget)
