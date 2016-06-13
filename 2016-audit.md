@@ -179,11 +179,22 @@ Status: review complete
 
 ## 14 ECMAScript Language: Functions and Classes
 
-Status: not yet begun
+Status: in progress
 
 - Spec bugs/editorial changes
   - Minor typo
+  - The spec allows for non-strict anonymous function declarations, although
+    the strictness of module code makes this impossible. We submitted a patch
+    to clarify the language around this detail:
+    https://github.com/tc39/ecma262/pull/610
 - Coverage holes
+  - [ ] [14.1 Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+    - Early errors for SuperCall and SuperProperte
+  - [ ] [14.2 Arrow Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+    - Early error for "ArrowParameters Contains YieldExpression"
+  - [ ] [14.3 Method Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+    - property descriptor for accessor methods (note the enumerability
+      distinction between Object Initializers and ClassTail)
   - [ ] 14.4.14 - YieldExpression (especially delegating yield)
   - [ ] [12.3.3.1.1 Runtime Semantics:
     EvaluateNew](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
