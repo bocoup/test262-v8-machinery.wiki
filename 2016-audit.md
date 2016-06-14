@@ -155,11 +155,11 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - (none)
+  - Applying Annex B.3.2 entails observing early errors that are not documented
+    in the definition of the annex itself (which may account for how we missed
+    test coverage initially). We've submitted a patch to make the extent of
+    B.3.2 clear https://github.com/tc39/ecma262/pull/607
 - Coverage holes
-  - Missing Annex B coverage due to omission in documentation of that
-    extension. We've offered a correction here:
-    https://github.com/tc39/ecma262/pull/607
   - [ ] [13.12 The switch
     Statement](https://tc39.github.io/ecma262/#sec-iteration-statements)
     - early errors (duplicate declarations/re-declarations in CaseBlock)
