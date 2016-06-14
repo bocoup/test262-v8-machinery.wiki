@@ -179,7 +179,7 @@ Status: review complete
 
 ## 14 ECMAScript Language: Functions and Classes
 
-Status: in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - Minor typo
@@ -199,6 +199,17 @@ Status: in progress
   - [ ] [12.3.3.1.1 Runtime Semantics:
     EvaluateNew](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     realm of TypeError thrown when applied to a non-constructor function
+  - [ ] [14.4.12 Runtime Semantics:
+    PropertyDefinitionEvaluation](https://tc39.github.io/ecma262/#sec-generator-function-definitions-runtime-semantics-propertydefinitionevaluation)
+    Error from DefinePropertyOrThrow during method definition
+  - [ ] [14.5.13 Runtime Semantics:
+    ClassDefinitionEvaluation](https://tc39.github.io/ecma262/#sec-runtime-semantics-classdefinitionevaluation)
+    Observable array iteration during execution of "inferred" constructor
+  - [ ] [14.5.14 Runtime Semantics:
+    BindingClassDeclarationEvaluation](https://tc39.github.io/ecma262/#sec-runtime-semantics-bindingclassdeclarationevaluation)
+    & [14.5.15 Runtime Semantics:
+    Evaluation](https://tc39.github.io/ecma262/#sec-class-definitions-runtime-semantics-evaluation)
+    Skipping name inference when object already defines a "name" property
 - Notes
   - (none)
 
