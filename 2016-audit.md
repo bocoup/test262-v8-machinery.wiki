@@ -66,7 +66,7 @@ Status: review complete
       possible source of bugs)
     - conditions that disable "mapped" arguments object
   - [ ] [9.4.1.2
-    [[Construct]]][https://tc39.github.io/ecma262/#sec-bound-function-exotic-objects-construct-argumentslist-newtarget]
+    [[Construct]]](https://tc39.github.io/ecma262/#sec-bound-function-exotic-objects-construct-argumentslist-newtarget)
     overriding the NewTarget when constructing a bound function
   - [ ] [9.4.3.1
     [[GetOwnProperty]]](https://tc39.github.io/ecma262/#sec-string-exotic-objects-getownproperty-p)
@@ -209,8 +209,7 @@ Status: not yet begun
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ]
-    [15.1.1Static Semantics: Early
+  - [ ] [15.1.1Static Semantics: Early
     Errors](https://tc39.github.io/ecma262/#sec-scripts-static-semantics-early-errors)
     `new.target` used in eval code
 - Notes
