@@ -215,14 +215,18 @@ Status: review complete
 
 ## 15 ECMAScript Language: Scripts and Modules
 
-Status: not yet begun
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] [15.1.1Static Semantics: Early
-    Errors](https://tc39.github.io/ecma262/#sec-scripts-static-semantics-early-errors)
-    `new.target` used in eval code
+  - [ ] [15.1 Scripts](https://tc39.github.io/ecma262/#sec-scripts)
+    - `new.target` early error (and permitted use in eval code)
+    - `super` early error (and permitted use in eval code)
+  - [ ] [15.2 Modules](https://tc39.github.io/ecma262/#sec-modules)
+    - [~Return] production parameter
+    - Re-export of IdentifierName which is an invalid IdentifierReference
+    - Early error for export of IdentifierReference
 - Notes
   - (none)
 
