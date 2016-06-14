@@ -9,7 +9,7 @@ Status: review complete
 - Coverage holes
   - [ ] Realms test for Proxy's [[DefineOwnProperty]] trap (SM fails, V8
     passes)
-  - [ ] Data Block byte initialization
+  - [x] Data Block byte initialization [gh-663](https://github.com/tc39/test262/pull/663)
 - Notes
   - (none)
 
@@ -20,8 +20,8 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] Additional uses of @@toPrimitive [gh-666](https://github.com/tc39/test262/pull/666)
-  - [ ] Additional uses of IsArray (bug in SpiderMonkey) [gh-667](https://github.com/tc39/test262/pull/667)
+  - [x] Additional uses of @@toPrimitive [gh-666](https://github.com/tc39/test262/pull/666)
+  - [x] Additional uses of IsArray (bug in SpiderMonkey) [gh-667](https://github.com/tc39/test262/pull/667)
 - Notes
   - (none)
 
