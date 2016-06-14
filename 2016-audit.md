@@ -215,9 +215,18 @@ Status: not yet begun
 - Notes
   - (none)
 
-## 18 The Global Object
+## 16 Error Handling and Language Extensions
 
-### Infinity, NaN, undefined global values
+Status: not yet begun
+
+- Spec bugs/editorial changes
+  - [ ] remove tests for ConversionError and RegExpError
+- Coverage holes
+  - (none)
+- Notes
+  - 2 tests exists to assert their values are undefined as they got removed from "IE9 Standard". This is not a valid spec-test, even asserting their value is undefined.
+
+## 18 The Global Object
 
 Status: not yet begun
 
@@ -228,18 +237,9 @@ Status: not yet begun
 - Notes
   - [ ] Improve tests replacing current with propdesc helper
 
-## 22.1.3.32 Array.prototype [ @@unscopables ]
+## 20 Numbers and Dates
 
 Status: not yet begun
-
-- Spec bugs/editorial changes
-  - (none)
-- Coverage holes
-  - [ ] Assert all own keys
-- Notes
-  - (none)
-
-## 20.3.3.1 Date.now
 
 - Spec bugs/editorial changes
   - (none)
@@ -247,6 +247,17 @@ Status: not yet begun
   - (none)
 - Notes
   - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
+
+## 22 Indexed Collections
+
+Status: not yet begun
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - [ ] 22.1.3.32 Array.prototype [ @@unscopables ] - Assert all own keys
+- Notes
+  - (none)
 
 ## 24 Structured Data
 
@@ -260,7 +271,7 @@ Status: not yet begun
 - Notes
   - (none)
 
-## 25.2 GeneratorFunction
+## 25 Control Abstraction Objects
 
 Status: not yet begun
 
@@ -277,24 +288,9 @@ Status: not yet begun
 - Notes
   - (none)
 
-## Many prototype and prototype methods from ES5
+---
 
-Status: not yet begun
+## Miscellaneous
 
-- Spec bugs/editorial changes
-  - (none)
-- Coverage holes
-  - [ ] missing prop-desc
-- Notes
-  - (none)
-
-## Error
-
-Status: not yet begun
-
-- Spec bugs/editorial changes
-  - [ ] remove tests for ConversionError and RegExpError
-- Coverage holes
-  - (none)
-- Notes
-  - 2 tests exists to assert their values are undefined as they got removed from "IE9 Standard". This is not a valid spec-test, even asserting their value is undefined.
+- [ ] Many prototype and prototype methods from ES5 are missing tests for
+  property descriptors
