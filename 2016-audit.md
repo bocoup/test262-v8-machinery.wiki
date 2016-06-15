@@ -125,7 +125,7 @@ Status: review complete
   - [ ] [12.3.4 Function
     Calls](https://tc39.github.io/ecma262/#sec-function-calls) honoring
     WithBaseObject (`this` value of CallExpression inside a `with` statement)
-  - [ ] [12.2.5.2Runtime Semantics:
+  - [ ] [12.2.5.2 Runtime Semantics:
     ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
     "spread element" (we only have tests for spread in function call positions)
   - [ ] [12.2.6.1 Static Semantics: Early
@@ -143,7 +143,7 @@ Status: review complete
   - [ ] [12.5.3 The delete
     Operator](https://tc39.github.io/ecma262/#sec-delete-operator)
     ReferenceError from deleting a SuperReference
-  - [ ] [12.14Conditional Operator ( ? :
+  - [ ] [12.14 Conditional Operator ( ? :
     )](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
     usage of `in` operator
   - [ ] [12.15 Assignment
