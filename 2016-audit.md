@@ -282,7 +282,7 @@ Status: review in progress
 
 ## 20 Numbers and Dates
 
-Status: not yet begun
+Status: review in progress
 
 - Spec bugs/editorial changes
   - (none)
@@ -330,7 +330,7 @@ Status: not yet begun
 
 ## 22 Indexed Collections
 
-Status: not yet begun
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
@@ -339,9 +339,20 @@ Status: not yet begun
 - Notes
   - (none)
 
+## 23 Keyed Collection
+
+Status: review complete
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - (none)
+- Notes
+  - (none)
+
 ## 24 Structured Data
 
-Status: not yet begun
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
@@ -353,7 +364,7 @@ Status: not yet begun
 
 ## 25 Control Abstraction Objects
 
-Status: not yet begun
+Status: review in progress
 
 - Spec bugs/editorial changes
   - (none)
@@ -365,5 +376,16 @@ Status: not yet begun
   - [ ] missing prop-desc tests for GeneratorFunction.prototype methods
   - [ ] missing tests for GeneratorFunction.prototype.constructor
   - [ ] missing tests for the length property on instances
+- Notes
+  - Promises not reviewed yet
+
+## 26 Reflection
+
+Status: review in progress
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - (none)
 - Notes
   - (none)
