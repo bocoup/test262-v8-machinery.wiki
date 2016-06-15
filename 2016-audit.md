@@ -263,7 +263,20 @@ Status: not yet begun
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - (none)
+  - [ ] 18.2.2 isFinite
+    - [ ] throws on Symbol arguments
+    - [ ] return abrupt completion from ToNumber
+    - [ ] ToNumber followed by ToPrimitive
+      - [ ] assert uses of @@ToPrimitive
+    - [ ] might improve tests for length property
+    - [ ] might improve assertions
+  - [ ] 18.2.3 isNaN
+    - [ ] throws on Symbol arg
+    - [ ] return abrupt completion from ToNumber
+    - [ ] ToNumber followed by ToPrimitive
+      - [ ] assert uses of @@ToPrimitive
+    - [ ] might improve tests for length property
+    - [ ] might improve assertions
 - Notes
   - [ ] Improve tests replacing current with propdesc helper
 
