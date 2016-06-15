@@ -249,7 +249,7 @@ Status: review complete
 Status: review in progress
 
 - Spec bugs/editorial changes
-  - (none)
+  - [ ] Update prop-desc tests, s/DontDelete/NonConfigurable (`git grep DontDelete test/built-ins/`)
 - Coverage holes
   - [ ] Many prototype and prototype methods from ES5 are missing tests for
     property descriptors
@@ -258,7 +258,7 @@ Status: review in progress
 
 ## 18 The Global Object
 
-Status: not yet begun
+Status: review in progress
 
 - Spec bugs/editorial changes
   - (none)
@@ -287,7 +287,24 @@ Status: not yet begun
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - (none)
+  - [ ] 20.2 The Math Object
+    - [ ] assert TypeErrors for no call/construct internals
+    - [ ] assert prototype is %ObjectPrototype%
+  - [ ] 20.2.2 Function Properties of the Math Object
+    - [ ] Assert ToNumber operations
+      - [ ] throws on Symbol arg
+      - [ ] Return custom abrupt completion
+      - [ ] cast values to number
+    - [ ] Fix tests with NaN (replace isNaN(x) with x !== x)
+    - [ ] Fix tests asserting the result is -0 or +0. e.g.: `if (Math.ceil(x) !== -0)`
+    - [ ] Some methods are missing `.length` prop-desc assertions
+    - [ ] 20.2.2.1 Math.abs is missing assertions (42, -42, etc)
+    - [ ] 20.2.2.3 Math.acosh
+      - [ ] Assert return when x === +Infinity
+      - [ ] Assert return on negative and/or floating numbers < 1
+    - [ ] 20.2.2.6 Math.atan: return values for -Infinity and +Infinity args are implementation
+    dependent, Math.PI/2 is not reliable to assert them as in `isEqual(Math.atan(x),Math.PI/2)`
+    - 
 - Notes
   - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
 
