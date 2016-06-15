@@ -304,9 +304,29 @@ Status: not yet begun
       - [ ] Assert return on negative and/or floating numbers < 1
     - [ ] 20.2.2.6 Math.atan: return values for -Infinity and +Infinity args are implementation
     dependent, Math.PI/2 is not reliable to assert them as in `isEqual(Math.atan(x),Math.PI/2)`
-    - 
+    - [ ] 20.2.2.11 Math.clz32: missing edge cases and other numbers as values, including NaN, Infinity,
+    `> 2 ** 32`, etc
+    - [ ] 20.2.2.17 Math.fround: missing returns for `If x is one of +0, -0, +∞, -∞, return x.`,
+    especially when the initial value of x is not a number. e.g.:
+    `Math.fround(new Number(Infinity)) === Infinity`
+    - [ ] 20.2.2.18 Math.hypot: missing coverage for -0
+    - [ ] 20.2.2.19 Math.imul: missing coverage for results
+    - [ ] 20.2.2.21 Math.log1p: missing coverage for results
+    - [ ] 20.2.2.24 Math.max
+      - [ ] missing prop-desc and length prop-desc
+      - [ ] compare -0 and +0 (current assertions does not secure that)
+    - [ ] 20.2.2.25 Math.min
+      - [ ] missing prop-desc and length prop-desc
+      - [ ] compare -0 and +0 (current assertions does not secure that)
+    - [ ] 20.2.2.29 Math.sign: missing assertions where x is not zero and not NaN
+    - [ ] 20.2.2.30 Math.sin: missing coverage for x === +0
+    - [ ] 20.2.2.35 Math.trunc
+      - [ ] `Math.trunc_Infinity.js` is wrong, asserting `Math.trunc(.9) === 0`
+      - [ ] Assertions with negative message, e.g.: `"Math.trunc produces incorrect result for 10"`
 - Notes
   - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
+  - [ ] rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
+  - [ ] rewrite tests for 20.2.2.24 Math.max
 
 ## 22 Indexed Collections
 
