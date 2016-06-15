@@ -35,9 +35,8 @@ Status: review complete
   - [ ] 8.1.1.2.1 - honoring `withEnvironment` (e.g. making sure that a
     @@unscopables property on the global scope does not do anything)
   - [ ] 8.1.1.2.2
-    - creating a binding for a non-configurable, no-writable property
-    - creating a deletable binding within a `with` statement (verify property
-      descriptor)
+    - creating a binding for a non-configurable, no-writable property (included
+      in forthcoming patch for "scripts")
   - [ ] 8.1.2.1 - error thrown during HasBinding check
 - Notes
   - Object Environment Records: CreateMutableBinding and InitializeBinding may
@@ -147,6 +146,9 @@ Status: review complete
   - [ ] [12.14Conditional Operator ( ? :
     )](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
     usage of `in` operator
+  - [ ] [12.15 Assignment
+    Operators](https://tc39.github.io/ecma262/#sec-assignment-operators)
+    Reference is created prior to evaluation of right-hand side
 - Notes
   - (none)
 
@@ -160,6 +162,8 @@ Status: review complete
     test coverage initially). We've submitted a patch to make the extent of
     B.3.2 clear https://github.com/tc39/ecma262/pull/607
 - Coverage holes
+  - [ ] [13.3.2](https://tc39.github.io/ecma262/#sec-variable-statement)
+    Reference is created prior to evaluation of right-hand side
   - [ ] [13.12 The switch
     Statement](https://tc39.github.io/ecma262/#sec-iteration-statements)
     - early errors (duplicate declarations/re-declarations in CaseBlock)
