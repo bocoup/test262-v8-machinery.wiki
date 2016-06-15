@@ -387,11 +387,13 @@ Status: review in progress
 
 ## 26 Reflection
 
-Status: review in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - (none)
+  - [ ] Proxy[[setPrototypeOf]] handler new observable order
+    - If booleanTrapResult is false, return false before checking [[IsExtensible]]
+      on the Proxy's target, this can be observed.
 - Notes
   - (none)
