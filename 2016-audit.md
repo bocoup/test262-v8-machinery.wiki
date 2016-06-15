@@ -244,6 +244,18 @@ Status: review complete
     are invalid. We opened https://github.com/tc39/test262/issues/674 to report
     this and verify our intention to remove them
 
+## 17 ECMAScript Standard Built-in Objects
+
+Status: review in progress
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - [ ] Many prototype and prototype methods from ES5 are missing tests for
+    property descriptors
+- Notes
+  - (none)
+
 ## 18 The Global Object
 
 Status: not yet begun
@@ -305,10 +317,3 @@ Status: not yet begun
   - [ ] missing tests for the length property on instances
 - Notes
   - (none)
-
----
-
-## Miscellaneous
-
-- [ ] Many prototype and prototype methods from ES5 are missing tests for
-  property descriptors
