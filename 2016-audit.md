@@ -33,11 +33,12 @@ Status: review complete
   - (none)
 - Coverage holes
   - [ ] 8.1.1.2.1 - honoring `withEnvironment` (e.g. making sure that a
-    @@unscopables property on the global scope does not do anything)
-  - [ ] 8.1.1.2.2
-    - creating a binding for a non-configurable, no-writable property (included
-      in forthcoming patch for "scripts")
-  - [ ] 8.1.2.1 - error thrown during HasBinding check
+    @@unscopables property on the global scope does not do anything);
+    tests submitted: [gh-675](https://github.com/tc39/test262/pull/675)
+  - [ ] 8.1.1.2.2 - creating a binding for a non-configurable, no-writable
+    property; included in forthcoming patch for "scripts"
+  - [ ] 8.1.2.1 - error thrown during HasBinding check; tests submitted:
+    [gh-675](https://github.com/tc39/test262/pull/675)
 - Notes
   - Object Environment Records: CreateMutableBinding and InitializeBinding may
     not be testable without a global object that is a Proxy (`with` statement
@@ -125,9 +126,10 @@ Status: review complete
   - [ ] [12.3.4 Function
     Calls](https://tc39.github.io/ecma262/#sec-function-calls) honoring
     WithBaseObject (`this` value of CallExpression inside a `with` statement)
-  - [ ] [12.2.5.2 Runtime Semantics:
+  - [x] [12.2.5.2 Runtime Semantics:
     ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
-    "spread element" (we only have tests for spread in function call positions)
+    "spread element" (we only have tests for spread in function call
+    positions); test submitted: [gh-672](https://github.com/tc39/test262/pull/672)
   - [ ] [12.2.6.1 Static Semantics: Early
     Errors](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     early error for CoverInitializedName (e.g. `({ a = 1 })`)
