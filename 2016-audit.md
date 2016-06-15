@@ -391,8 +391,15 @@ Status: review in progress
   - [ ] Generator.prototype.next validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
     - [ ] TypeError when GeneratorState is "executing" (next called during another next execution, before it's suspended)
+  - [ ] Generator.prototype.return validation
+    - [ ] TypeError when this is not object (missing coverage for a few types)
+  - [ ] Generator.prototype.throws validation
+    - [ ] TypeError when this is not object (missing coverage for a few types)
+  - [ ] `Generator#return` and `#throws` calls after `"suspendedYield"` states (no try catch conditions)
 - Notes
   - Promises not reviewed yet
+  - [ ] Improve description for GeneratorPrototype/return/from-state-executing.js
+  - [ ] Improve contents of GeneratorPrototype/return/from-state-suspended-start.js, as we can observe from the GeneratorBody along with uses of yield.
 
 ## 26 Reflection
 
