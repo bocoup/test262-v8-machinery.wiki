@@ -342,8 +342,14 @@ Status: review complete
   - (none)
 - Coverage holes
   - [ ] 22.1.3.32 Array.prototype [ @@unscopables ] - Assert all own keys
+  - [ ] Array#sort
+    - [ ] comparefn is not callable
+    - [ ] return abrupt from comparefn
+    - [ ] reutrn abrupt from ToNumber(comparefn)
+    - [ ] ToNumber(comparefn) when it returns equiv type values for 1 and -1
 - Notes
-  - (none)
+  - [ ] Array#sort: the test in S15.4.4.11_A2.2_T1.js can have a better description
+  - [ ] Array#sort: S15.4.4.11_A2.2_T2.js and S15.4.4.11_A2.2_T3.js are duplicates
 
 ## 23 Keyed Collection
 
@@ -382,6 +388,9 @@ Status: review in progress
   - [ ] missing prop-desc tests for GeneratorFunction.prototype methods
   - [ ] missing tests for GeneratorFunction.prototype.constructor
   - [ ] missing tests for the length property on instances
+  - [ ] Generator.prototype.next validation
+    - [ ] TypeError when this is not object (missing coverage for a few types)
+    - [ ] TypeError when GeneratorState is "executing" (next called during another next execution, before it's suspended)
 - Notes
   - Promises not reviewed yet
 
