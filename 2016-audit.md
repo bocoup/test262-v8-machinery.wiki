@@ -232,14 +232,17 @@ Status: review complete
 
 ## 16 Error Handling and Language Extensions
 
-Status: not yet begun
+Status: review complete
 
 - Spec bugs/editorial changes
   - [ ] remove tests for ConversionError and RegExpError
 - Coverage holes
-  - (none)
+  - [ ] Add test restricting ":" following BindingIdentifier
 - Notes
   - 2 tests exists to assert their values are undefined as they got removed from "IE9 Standard". This is not a valid spec-test, even asserting their value is undefined.
+  - As many as 24 tests concerning the "caller" property of function objects
+    are invalid. We opened https://github.com/tc39/test262/issues/674 to report
+    this and verify our intention to remove them
 
 ## 18 The Global Object
 
