@@ -382,7 +382,8 @@ Status
     property enumerability; this test should be updated:
     test/built-ins/RegExp/prototype/lastIndex/S15.10.7.5_A9.js
 - Notes
-  - (none)
+  - [ ] `test/language/literals/regexp/u-unicode-esc-bounds.js` should be updated
+    with the correct lower boundary
 
 ## 22 Indexed Collections
 
