@@ -366,6 +366,24 @@ Status: review complete
   - Number.isInteger steps 4 and 5 can be replaced by SameValue(number, integer), non-observable change, same behavior
   - [ ] built-ins/Date/prototype/* has some wrong info when testing for non writable props but mentioning DontEnum
 
+## 21 Text Processing
+
+Status
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - [ ] `y` should not effect the meaning of `^`
+  - [ ] Special casing of RegExp prototype as "this" value in `global`,
+    `ignoreCase`, `multiline`, `source`, `sticky`, and `unicode`
+  - [ ] [21.2.5.10 get RegExp.prototype.source](https://tc39.github.io/ecma262/#sec-get-regexp.prototype.source)
+    Semantics are not tested at all
+  - [ ] [21.2.6.1 lastIndex](https://tc39.github.io/ecma262/#sec-lastindex)
+    property enumerability; this test should be updated:
+    test/built-ins/RegExp/prototype/lastIndex/S15.10.7.5_A9.js
+- Notes
+  - (none)
+
 ## 22 Indexed Collections
 
 Status: review complete
