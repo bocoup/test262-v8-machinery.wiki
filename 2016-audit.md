@@ -368,7 +368,7 @@ Status: review complete
 
 ## 21 Text Processing
 
-Status
+Status: review in progress
 
 - Spec bugs/editorial changes
   - (none)
@@ -381,9 +381,15 @@ Status
   - [ ] [21.2.6.1 lastIndex](https://tc39.github.io/ecma262/#sec-lastindex)
     property enumerability; this test should be updated:
     test/built-ins/RegExp/prototype/lastIndex/S15.10.7.5_A9.js
+  - [ ] String.prototype methods: most are missing RequireCoercibleObject abrupt completions
+  - [ ] String#charAt: ToInteger(pos) operations
+  - [ ] String#charCodeAt: isNaN checks; ToInteger(pos) operations
+  - [ ] String.prototype [ @@iterator ]: Missing coverage of the returned iterator object (tests for .next calls are present on built-ins/StringIteratorPrototype)
+  - [ ] length of String instances, including prop-desc
 - Notes
   - [ ] `test/language/literals/regexp/u-unicode-esc-bounds.js` should be updated
     with the correct lower boundary
+  - Some tests are asserting language features for obj instances of String, they are irrelevant to the String ctor.
 
 ## 22 Indexed Collections
 
