@@ -347,9 +347,38 @@ Status: review complete
     - [ ] return abrupt from comparefn
     - [ ] reutrn abrupt from ToNumber(comparefn)
     - [ ] ToNumber(comparefn) when it returns equiv type values for 1 and -1
+  - [ ] [22.2.3.5 %TypedArray%.prototype.copyWithin](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.copywithin)
+    preservation of bit-level encoding
+  - [ ] [22.2.3.6 %TypedArray%.prototype.entries](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.entries)
+    Iterator's prototype is the ArrayIteratorPrototype
+  - [ ] [22.2.3.16 %TypedArray%.prototype.keys](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.keys)
+    Iterator's prototype is the ArrayIteratorPrototype
+  - [ ] [22.2.4.6 TypedArrayCreate](https://tc39.github.io/ecma262/#typedarray-create)
+    Verification of `[[ArrayLength]]`; observable from `of`, `from`,
+    `#filter`, `#map`, and `#slice`; `#subarray` will need a unique test which
+    asserts that the verification does *not* take place
+     - `TypedArray.of.call(function() { return new Int8Array(0); }, 1)` should not pass
+     - `TypedArray.of.call(function() { return new Int8Array(2); }, 1)` should pass
+  - [ ] [22.2.3.26 %TypedArray%.prototype.sort](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.sort)
+    Sort order of +0 and -0 (current test is inadequate)
+  - [ ] [22.2.3.30 %TypedArray%.prototype.values](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.values)
+    Iterator's prototype is the ArrayIteratorPrototype
+  - [ ] [22.2.4.3 TypedArray ( typedArray )](https://tc39.github.io/ecma262/#typedarray-create)
+    - Verify that array buffer contents are copied
+    - Verify that `srcByteOffset` is preserved in new instance
+  - [ ] [22.2.4.5 TypedArray ( buffer [ , byteOffset [ , length ] ] )](https://tc39.github.io/ecma262/#sec-typedarray-buffer-byteoffset-length)
+    - Assert a TypeError when buffer is detached
+    - Avoid false positive for tests where bufferByteLength % elementSize != 0
 - Notes
   - [ ] Array#sort: the test in S15.4.4.11_A2.2_T1.js can have a better description
   - [ ] Array#sort: S15.4.4.11_A2.2_T2.js and S15.4.4.11_A2.2_T3.js are duplicates
+  - [ ] %TypedArray%.prototype.length: the tests named `this-is-not-object.js`
+    and `this-is-not-object-strict-mode.js` should be merged into a single file
+  - [ ] Tests for using `call` or `apply` with static TypedArray methods do not
+    need `testWithTypedArrayConstructors` and do not belong in
+    `built-ins/TypedArrays/`
+  - [ ] Test for `TypedArray(typedArray)` should be updated to verify that the
+    array buffer contents are copied
 
 ## 23 Keyed Collection
 
