@@ -293,6 +293,26 @@ Status: review in progress
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
+  - [ ] prop-desc tests
+  - [ ] Number
+    - [ ] custom abrupt completions from ToNumber
+    - [ ] OrdinaryCreateFromConstructor using custom NewTarget (Reflect.ctor)
+  - [ ] Number.EPSILON
+  - [ ] Number.isFinite (only covers length and name, different from isFinite)
+  - [ ] Number.isInteger: non-number args; -Infinity; negatives; 0s; edge cases(?)
+  - [ ] Number.isNaN: add other cases that would return true in isNaN only, but false here, like undefined, "NaN", etc
+  - [ ] Number.isSafeInteger
+  - [ ] Number.MIN_VALUE: value is approximately 5e-324, remove assertion with exact value. Otherwise, replace assertion with assert.sameValue
+  - [ ] Number.NaN: replace isNaN check
+  - [ ] Number.NEGATIVE_INFINITY: assert value. remove isFinite check
+  - [ ] Number.POSITIVE_INFINITY: assert value. remove isFinite check
+  - [ ] Number.parseFloat
+  - [ ] Number.parseInt
+  - [ ] Number.prototype: improve assertions where it is a Number object with value == 0
+    - [ ] Number#constructor: missing prop-desc
+    - [ ] Number#toFixed: `S15.7.4.5_A1.3_T01.js` is unnecessary; improve assertions on 1e21 cases; missing > 1e21 cases; missing abrupt completions from this and arg
+    - [ ] Number#toString: Throws if this is Symbol; ToInteger operations on radix, including abrupt completions; RangeError for out of bound radix values;
+    - [ ] Number#valueOf: this is symbol
   - [ ] 20.2 The Math Object
     - [ ] assert TypeErrors for no call/construct internals
     - [ ] assert prototype is %ObjectPrototype%
@@ -333,6 +353,8 @@ Status: review in progress
   - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
   - [ ] rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
   - [ ] rewrite tests for 20.2.2.24 Math.max
+  - [ ] built-ins/Number/symbol-number-coercion.js is covering parts beyond the built-in, needs cleanup
+  - Number.isInteger steps 4 and 5 can be replaced by SameValue(number, integer), non-observable change, same behavior
 
 ## 22 Indexed Collections
 
