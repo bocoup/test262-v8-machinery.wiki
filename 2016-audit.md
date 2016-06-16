@@ -255,7 +255,9 @@ Status: review complete
 Status: review in progress
 
 - Spec bugs/editorial changes
-  - [ ] Update prop-desc tests, s/DontDelete/NonConfigurable (`git grep DontDelete test/built-ins/`)
+  - [ ] Update prop-desc tests, s/DontDelete/NonConfigurable
+  - [ ] Update prop-desc tests, s/DontEnum/NonEnumerable
+  - [ ] Update prop-desc tests, s/ReadOnly/NonWritable
 - Coverage holes
   - [ ] Many prototype and prototype methods from ES5 are missing tests for
     property descriptors
@@ -288,15 +290,14 @@ Status: review in progress
 
 ## 20 Numbers and Dates
 
-Status: review in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
   - [ ] prop-desc tests
-  - [ ] Number
-    - [ ] custom abrupt completions from ToNumber
-    - [ ] OrdinaryCreateFromConstructor using custom NewTarget (Reflect.ctor)
+  - [ ] Custom NewTarget on OrdinaryCreateFromConstructor: Number and Date
+  - [ ] Number: custom abrupt completions from ToNumber
   - [ ] Number.EPSILON
   - [ ] Number.isFinite (only covers length and name, different from isFinite)
   - [ ] Number.isInteger: non-number args; -Infinity; negatives; 0s; edge cases(?)
@@ -349,12 +350,21 @@ Status: review in progress
     - [ ] 20.2.2.35 Math.trunc
       - [ ] `Math.trunc_Infinity.js` is wrong, asserting `Math.trunc(.9) === 0`
       - [ ] Assertions with negative message, e.g.: `"Math.trunc produces incorrect result for 10"`
+  - [ ] 20.3.2.2 Date ( value )
+    - Missing coverage for ToPrimitive operations on value
+    - Custom NewTarget on OrdinaryCreateFromConstructor
+    - ToNumber(v) operations
+    - length and name properties
+    - [ ] Date.prototype methods are missing abrupt completion assertions from thisTimeValue; handling NaN; and ToNumber operations on args
+    - [ ] Date.prototype.toString: "Invalid Date" cases
+    - [ ] Date.prototype.valueOf: many tests are covering the `Date` constructor; missing coverage for thisTimeValue validations
 - Notes
   - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
   - [ ] rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
   - [ ] rewrite tests for 20.2.2.24 Math.max
   - [ ] built-ins/Number/symbol-number-coercion.js is covering parts beyond the built-in, needs cleanup
   - Number.isInteger steps 4 and 5 can be replaced by SameValue(number, integer), non-observable change, same behavior
+  - [ ] built-ins/Date/prototype/* has some wrong info when testing for non writable props but mentioning DontEnum
 
 ## 22 Indexed Collections
 
