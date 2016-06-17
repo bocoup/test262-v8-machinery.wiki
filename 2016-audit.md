@@ -397,7 +397,7 @@ Status: review complete
 
 ## 21 Text Processing
 
-Status: review in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
