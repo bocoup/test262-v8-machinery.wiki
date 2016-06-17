@@ -491,7 +491,7 @@ Status: review complete
 
 ## 25 Control Abstraction Objects
 
-Status: review in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
@@ -511,10 +511,41 @@ Status: review in progress
   - [ ] Generator.prototype.throws validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
   - [ ] `Generator#return` and `#throws` calls after `"suspendedYield"` states (no try catch conditions)
+  - [ ] [25.4.1.3.1 Promise Reject Functions](https://tc39.github.io/ecma262/#sec-promise-reject-functions)
+    Extend existing tests to assert return value (`undefined` in all cases)
+  - [ ] [25.4.1.3.2 Promise Resolve Functions](https://tc39.github.io/ecma262/#sec-promise-resolve-functions)
+    - Tests for the `[[AlreadyResolved]]` check (`resolve-ignored-via-*.js` tests to
+      match the existing `reject-ignored-via-*.js` tests)
+    - Extend existing tests to assert return value (`undefined` in all cases)
+  - [ ] [25.4.4.1.1 Runtime Semantics: PerformPromiseAll](https://tc39.github.io/ecma262/#sec-performpromiseall)
+    Abrupt completion from `Call(resultCapability.[[Resolve]]` (should lead to
+    a rejected promise
+  - [ ] [25.4.4.2 Promise.prototype](https://tc39.github.io/ecma262/#sec-promise.prototype)
+    Property descritor for `Promise.prototype`
+  - [ ] [25.4.4.3 Promise.race](https://tc39.github.io/ecma262/#sec-promise.race)
+    Tests should more strictly assert adherence to the iterator protocol--that
+    IteratorClose is called when `then` returns an abrupt compleetion (we have
+    a test for `resolve`), and that IteratorClose is *not* called for other
+    abrupt completions (due to iteratorRecord.[[Done]] being `true`)
+  - [ ] [25.4.4.4 Promise.reject](https://tc39.github.io/ecma262/#sec-promise.reject)
+    - Invocation of promiseCapability.[[Reject]]
+    - Abrupt completion from promiseCapability.[[Reject]]
+  - [ ] [25.4.4.5 Promise.resolve](https://tc39.github.io/ecma262/#sec-promise.resolve)
+    - Invocation of promiseCapability.[[Reject]] (partial coverage in `resolve-from-promise-capability.js`
+    - Abrupt completion from promiseCapability.[[Reject]]
+  - [ ] [25.4.5.1 Promise.prototype.catch](https://tc39.github.io/ecma262/#sec-promise.prototype.catch)
+    - Non-object `this` value
+    - `this` value does not define `then`
+    - `this` value has a "poisoned" `then` property
+    - Abrupt completion returned by `then`
 - Notes
-  - Promises not reviewed yet
   - [ ] Improve description for GeneratorPrototype/return/from-state-executing.js
   - [ ] Improve contents of GeneratorPrototype/return/from-state-suspended-start.js, as we can observe from the GeneratorBody along with uses of yield.
+  - [ ] [Promise/prototype/S25.4.5_A1.1_T1.js](https://github.com/tc39/test262/blob/91d06f50b5626214a76b5c315d88cd287913e6fc/test/built-ins/Promise/prototype/S25.4.5_A1.1_T1.js)
+    does not test the semantics it describes and should be re-written
+  - [ ] [25.4.5Properties of the Promise Prototype Object](https://tc39.github.io/ecma262/#sec-properties-of-the-promise-prototype-object)
+    Replace "weak" `instanceof` test with "strong" test for value of
+    [[Prototype]] internal slot
 
 ## 26 Reflection
 
