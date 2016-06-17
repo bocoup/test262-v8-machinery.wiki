@@ -288,6 +288,34 @@ Status: review in progress
 - Notes
   - [ ] Improve tests replacing current with propdesc helper
 
+## 19 Fundamental Objects
+
+Status: review complete
+
+- Spec bugs/editorial changes
+  - (none)
+- Coverage holes
+  - [ ] 19.1.1.1 Object
+    - [ ] all tests for "If NewTarget is neither undefined nor the active function"
+      e.g.: `a = Reflect.construct(Object, [{a: 42}], function() {});`
+    - [ ] symbol values where newtarget is Object
+    - [ ] length prop-desc
+    - [ ] name property value and desc
+  - [ ] Object.getOwnPropertySymbols: missing abrupt completions, tests on object with multiple symbol keys, etc
+  - [ ] Object#isPrototypeOf returning abrupt from [[GetPrototypeOf]], in Proxies; Returning false when V is not Object (before evaluating ToObject(this)), and true for regular conditions
+  - [ ] Function#constructor missing prop-desc
+  - [ ] Boolean#toString and Boolean#valueOf called with literal boolean types as this
+  - [ ] Well-known symbols might have a value check to verify their transcription, this can be done with a String() call passing the symbol as the value; include typeof checks as well?
+  - [ ] Symbol#toString is missing some coverage (this is not Symbol, etc, see #valueOf)
+  - [ ] Symbol.prototype prop-desc
+  - [ ] Error#message is the empty String
+  - [ ] Error#toString abrupt completions from get name, get message and ToString operations
+- Notes
+  - [ ] `test/built-ins/Object/assign/source-get-attr-error.js` is using ES6's method definition syntax, it might be replaced.
+  - [ ] remove duplicated tests for Object#toString when this is null or undefined
+  - [ ] `test/built-ins/Symbol/species/builtin-getter-name.js` is a duplicate
+  - [ ] Symbol auto-boxing tests on strict mode can have a better isolation on the part that throws; it's probably placed wrong in that folder as this is not a test for `Symbol()`
+
 ## 20 Numbers and Dates
 
 Status: review complete
