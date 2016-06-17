@@ -266,7 +266,7 @@ Status: review in progress
 
 ## 18 The Global Object
 
-Status: review in progress
+Status: review complete
 
 - Spec bugs/editorial changes
   - (none)
@@ -287,6 +287,7 @@ Status: review in progress
     - [ ] might improve assertions
 - Notes
   - [ ] Improve tests replacing current with propdesc helper
+  - [ ] decodeURI* and encodeURI*: lots of trailing spaces
 
 ## 19 Fundamental Objects
 
