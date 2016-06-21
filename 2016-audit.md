@@ -388,7 +388,7 @@ Status: review complete
     - [ ] Date.prototype.toString: "Invalid Date" cases
     - [ ] Date.prototype.valueOf: many tests are covering the `Date` constructor; missing coverage for thisTimeValue validations
 - Notes
-  - [ ] Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
+  - [ ] Date.now: Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
   - [ ] rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
   - [ ] rewrite tests for 20.2.2.24 Math.max
   - [ ] built-ins/Number/symbol-number-coercion.js is covering parts beyond the built-in, needs cleanup
