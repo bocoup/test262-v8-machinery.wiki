@@ -133,7 +133,9 @@ Status: review complete
   - [ ] [12.2.6.1 Static Semantics: Early
     Errors](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     early error for CoverInitializedName (e.g. `({ a = 1 })`)
-  - [ ] [12.3.5 The super Keyword](https://tc39.github.io/ecma262/#sec-super-keyword)
+  - [ ] **Under review** [gh-687](https://github.com/tc39/test262/pull/687)
+    [12.3.5 The super
+    Keyword](https://tc39.github.io/ecma262/#sec-super-keyword)
     Coverage here is very light, and organized inconsistently. Instead of
     `language/statements/class/super/`, we need `language/expressions/super/`.
   - [ ] [12.3.8 Meta Properties](https://tc39.github.io/ecma262/#sec-meta-properties)
@@ -201,7 +203,8 @@ Status: review complete
   - [ ] [14.3 Method Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
     - property descriptor for accessor methods (note the enumerability
       distinction between Object Initializers and ClassTail)
-  - [ ] 14.4.14 - YieldExpression (especially delegating yield)
+  - [ ] **Under review** [gh-681](https://github.com/tc39/test262/pull/681)
+    14.4.14 - YieldExpression (especially delegating yield)
   - [ ] [12.3.3.1.1 Runtime Semantics:
     EvaluateNew](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     realm of TypeError thrown when applied to a non-constructor function
