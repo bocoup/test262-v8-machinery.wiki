@@ -61,6 +61,8 @@ Issue | [5045 - HTML comments are enabled in module code (violating spec)](https
 Patch | [2009963002 [modules] Disable HTML-like comments](https://codereview.chromium.org/2009963002/) | Under review
 Issue | [5064 - Preparser does not restrict duplicate parameters in arrow functions](https://bugs.chromium.org/p/v8/issues/detail?id=5064) | Confirmed
 Issue | [5090 - Inaccurate error message](https://bugs.chromium.org/p/v8/issues/detail?id=5090) | Unconfirmed
+Issue | [5131 - Abrupt completions from delegating yield are not honored](https://bugs.chromium.org/p/v8/issues/detail?id=5131) | Confirmed
+Issue | [5132 - Protocol violation incorrectly completes normally](https://bugs.chromium.org/p/v8/issues/detail?id=5132) | Confirmed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
