@@ -119,7 +119,7 @@ Status: review complete
     subsequent Reference values are never retrieved. We submitted this patch to
     address that: https://github.com/tc39/ecma262/pull/609
 - Coverage holes
-  - [ ] *Under review** [gh-693](https://github.com/tc39/test262/pull/693)
+  - [ ] **Under review** [gh-693](https://github.com/tc39/test262/pull/693)
     [12.2.1.5 Static Semantics:
     IsValidSimpleAssignmentTarget](https://tc39.github.io/ecma262/#sec-semantics-static-semantics-isvalidsimpleassignmenttarget)
     negative syntax test for recursive application through cover grammar (e.g.
