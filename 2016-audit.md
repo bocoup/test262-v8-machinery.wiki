@@ -124,14 +124,17 @@ Status: review complete
     IsValidSimpleAssignmentTarget](https://tc39.github.io/ecma262/#sec-semantics-static-semantics-isvalidsimpleassignmenttarget)
     negative syntax test for recursive application through cover grammar (e.g.
     `([]) = []`)
-  - [ ] [12.3.4 Function
-    Calls](https://tc39.github.io/ecma262/#sec-function-calls) honoring
-    WithBaseObject (`this` value of CallExpression inside a `with` statement)
-  - [x] [12.2.5.2 Runtime Semantics:
+  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.3.4 Function Calls](https://tc39.github.io/ecma262/#sec-function-calls)
+    honoring WithBaseObject (`this` value of CallExpression inside a `with`
+    statement)
+  - [x] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.2.5.2 Runtime Semantics:
     ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
     "spread element" (we only have tests for spread in function call
     positions); test submitted: [gh-672](https://github.com/tc39/test262/pull/672)
-  - [ ] [12.2.6.1 Static Semantics: Early
+  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.2.6.1 Static Semantics: Early
     Errors](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     early error for CoverInitializedName (e.g. `({ a = 1 })`)
   - [ ] **Under review** [gh-687](https://github.com/tc39/test262/pull/687)
@@ -139,21 +142,36 @@ Status: review complete
     Keyword](https://tc39.github.io/ecma262/#sec-super-keyword)
     Coverage here is very light, and organized inconsistently. Instead of
     `language/statements/class/super/`, we need `language/expressions/super/`.
-  - [ ] [12.3.8 Meta Properties](https://tc39.github.io/ecma262/#sec-meta-properties)
-    We have tests for use of `new.target` from within an arrow function (which
-    is probably the most interesting case), but we should have test for
-    mainline usages, as well. Note that since the expression simply returns the
-    result of the GetNewTarget abstract operation, we are implicitly testing it
+  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.3.8 Meta
+    Properties](https://tc39.github.io/ecma262/#sec-meta-properties) We have
+    tests for use of `new.target` from within an arrow function (which is
+    probably the most interesting case), but we should have test for mainline
+    usages, as well. Note that since the expression simply returns the result
+    of the GetNewTarget abstract operation, we are implicitly testing it
     through a number of other tests that use that abstract operation.
-  - [ ] [12.5.3 The delete
+  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.5.3 The delete
     Operator](https://tc39.github.io/ecma262/#sec-delete-operator)
     ReferenceError from deleting a SuperReference
-  - [ ] [12.14 Conditional Operator ( ? :
-    )](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
+  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    [12.14 Conditional Operator ( ?
+    :)](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
     usage of `in` operator
-  - [ ] [12.15 Assignment
+  - [x] ~~[12.15 Assignment
     Operators](https://tc39.github.io/ecma262/#sec-assignment-operators)
-    Reference is created prior to evaluation of right-hand side
+    Reference is created prior to evaluation of right-hand side~~ (already
+    covered:
+    - [`language/expressions/assignment/S11.13.1_A5_T1.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/assignment/S11.13.1_A5_T1.js)
+    - [`language/expressions/postfix-increment/S11.3.1_A5_T1.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/postfix-increment/S11.3.1_A5_T1.js)
+    - [`language/expressions/postfix-increment/S11.3.1_A5_T2.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/postfix-increment/S11.3.1_A5_T2.js)
+    - [`language/expressions/postfix-increment/S11.3.1_A5_T3.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/postfix-increment/S11.3.1_A5_T3.js)
+    - [`language/expressions/postfix-increment/S11.3.1_A5_T4.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/postfix-increment/S11.3.1_A5_T4.js)
+    - [`language/expressions/postfix-increment/S11.3.1_A5_T5.js`](https://github.com/tc39/test262/blob/149cd4ae9a7641d41c210c1fe540e67ddf94e276/test/language/expressions/postfix-increment/S11.3.1_A5_T5.js)
+    - `language/expressions/postfix-decrement/S11.3.2_A5_*`
+    - `language/expressions/prefix-decrement/S11.4.5_A5_*`
+    - `language/expressions/prefix-increment/S11.4.4_A5_*`
+
 - Notes
   - (none)
 
