@@ -249,7 +249,8 @@ Status: review complete
   - (none)
 - Coverage holes
   - [ ] [15.1 Scripts](https://tc39.github.io/ecma262/#sec-scripts)
-    - `new.target` early error (and permitted use in eval code)
+    - **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+      `new.target` early error (and permitted use in eval code)
     - `super` early error (and permitted use in eval code)
   - [ ] [15.2 Modules](https://tc39.github.io/ecma262/#sec-modules)
     - [~Return] production parameter
