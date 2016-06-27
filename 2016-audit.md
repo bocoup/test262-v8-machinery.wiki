@@ -526,6 +526,8 @@ Status: review complete
   - [ ] missing prop-desc test for GeneratorFunction.prototype.prototype
   - [ ] missing tests for GeneratorFunction.prototype.constructor
   - [ ] missing tests for the length property on instances
+  - [ ] GeneratorFunction: SyntaxError when parameters Contains YieldExpression
+  - [ ] GeneratorFunction: `prototype` property of instance
   - [ ] Generator.prototype.next validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
   - [ ] Generator.prototype.return validation
