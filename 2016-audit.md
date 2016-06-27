@@ -523,17 +523,16 @@ Status: review complete
   - [ ] extensibility test for GeneratorFunction ctor
   - [ ] extensibility test for GeneratorFunction prototype
   - [ ] missing prop-desc tests for GeneratorFunction.prototype
-  - [ ] missing prop-desc tests for GeneratorFunction.prototype methods
+  - [ ] missing prop-desc test for GeneratorFunction.prototype.prototype
   - [ ] missing tests for GeneratorFunction.prototype.constructor
   - [ ] missing tests for the length property on instances
   - [ ] Generator.prototype.next validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-    - [ ] TypeError when GeneratorState is "executing" (next called during another next execution, before it's suspended)
   - [ ] Generator.prototype.return validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
   - [ ] Generator.prototype.throws validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] `Generator#return` and `#throws` calls after `"suspendedYield"` states (no try catch conditions)
+  - [ ] Generator#return completion value when invoked from "completed" state
   - [ ] [25.4.1.3.1 Promise Reject Functions](https://tc39.github.io/ecma262/#sec-promise-reject-functions)
     Extend existing tests to assert return value (`undefined` in all cases)
   - [ ] [25.4.1.3.2 Promise Resolve Functions](https://tc39.github.io/ecma262/#sec-promise-resolve-functions)
