@@ -519,55 +519,89 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] name and length properties of GeneratorFunction ctor
-  - [ ] extensibility test for GeneratorFunction ctor
-  - [ ] extensibility test for GeneratorFunction prototype
-  - [ ] missing prop-desc tests for GeneratorFunction.prototype
-  - [ ] missing prop-desc test for GeneratorFunction.prototype.prototype
-  - [ ] missing tests for GeneratorFunction.prototype.constructor
-  - [ ] missing tests for the length property on instances
-  - [ ] GeneratorFunction: SyntaxError when parameters Contains YieldExpression
-  - [ ] GeneratorFunction: `prototype` property of instance
-  - [ ] Generator.prototype.next validation
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    name and length properties of GeneratorFunction ctor
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    extensibility test for GeneratorFunction ctor
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    extensibility test for GeneratorFunction prototype
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    missing prop-desc tests for GeneratorFunction.prototype
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    missing prop-desc test for GeneratorFunction.prototype.prototype
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    missing tests for GeneratorFunction.prototype.constructor
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    missing tests for the length property on instances
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    GeneratorFunction: SyntaxError when parameters Contains YieldExpression
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    GeneratorFunction: `prototype` property of instance
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Generator.prototype.next validation
+    - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+      TypeError when this is not object (missing coverage for a few types)
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Generator.prototype.return validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] Generator.prototype.return validation
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Generator.prototype.throws validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] Generator.prototype.throws validation
-    - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] Generator#return completion value when invoked from "completed" state
-  - [ ] [25.4.1.3.1 Promise Reject Functions](https://tc39.github.io/ecma262/#sec-promise-reject-functions)
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Generator#return completion value when invoked from "completed" state
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.1.3.1 Promise Reject
+    Functions](https://tc39.github.io/ecma262/#sec-promise-reject-functions)
     Extend existing tests to assert return value (`undefined` in all cases)
-  - [ ] [25.4.1.3.2 Promise Resolve Functions](https://tc39.github.io/ecma262/#sec-promise-resolve-functions)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.1.3.2 Promise Resolve
+    Functions](https://tc39.github.io/ecma262/#sec-promise-resolve-functions)
     - Tests for the `[[AlreadyResolved]]` check (`resolve-ignored-via-*.js` tests to
       match the existing `reject-ignored-via-*.js` tests)
     - Extend existing tests to assert return value (`undefined` in all cases)
-  - [ ] [25.4.4.1.1 Runtime Semantics: PerformPromiseAll](https://tc39.github.io/ecma262/#sec-performpromiseall)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.4.1.1 Runtime Semantics:
+    PerformPromiseAll](https://tc39.github.io/ecma262/#sec-performpromiseall)
     Abrupt completion from `Call(resultCapability.[[Resolve]]` (should lead to
     a rejected promise
-  - [ ] [25.4.4.2 Promise.prototype](https://tc39.github.io/ecma262/#sec-promise.prototype)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.4.2
+    Promise.prototype](https://tc39.github.io/ecma262/#sec-promise.prototype)
     Property descritor for `Promise.prototype`
-  - [ ] [25.4.4.3 Promise.race](https://tc39.github.io/ecma262/#sec-promise.race)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.4.3 Promise.race](https://tc39.github.io/ecma262/#sec-promise.race)
     Tests should more strictly assert adherence to the iterator protocol--that
     IteratorClose is called when `then` returns an abrupt compleetion (we have
     a test for `resolve`), and that IteratorClose is *not* called for other
     abrupt completions (due to iteratorRecord.[[Done]] being `true`)
-  - [ ] [25.4.4.4 Promise.reject](https://tc39.github.io/ecma262/#sec-promise.reject)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.4.4
+    Promise.reject](https://tc39.github.io/ecma262/#sec-promise.reject)
     - Invocation of promiseCapability.[[Reject]]
     - Abrupt completion from promiseCapability.[[Reject]]
-  - [ ] [25.4.4.5 Promise.resolve](https://tc39.github.io/ecma262/#sec-promise.resolve)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.4.5
+    Promise.resolve](https://tc39.github.io/ecma262/#sec-promise.resolve)
     - Invocation of promiseCapability.[[Reject]] (partial coverage in `resolve-from-promise-capability.js`
     - Abrupt completion from promiseCapability.[[Reject]]
-  - [ ] [25.4.5.1 Promise.prototype.catch](https://tc39.github.io/ecma262/#sec-promise.prototype.catch)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.5.1
+    Promise.prototype.catch](https://tc39.github.io/ecma262/#sec-promise.prototype.catch)
     - Non-object `this` value
     - `this` value does not define `then`
     - `this` value has a "poisoned" `then` property
     - Abrupt completion returned by `then`
 - Notes
-  - [ ] Improve description for GeneratorPrototype/return/from-state-executing.js
-  - [ ] Improve contents of GeneratorPrototype/return/from-state-suspended-start.js, as we can observe from the GeneratorBody along with uses of yield.
-  - [ ] [Promise/prototype/S25.4.5_A1.1_T1.js](https://github.com/tc39/test262/blob/91d06f50b5626214a76b5c315d88cd287913e6fc/test/built-ins/Promise/prototype/S25.4.5_A1.1_T1.js)
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Improve description for GeneratorPrototype/return/from-state-executing.js
+  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    Improve contents of GeneratorPrototype/return/from-state-suspended-start.js, as we can observe from the GeneratorBody along with uses of yield.
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [Promise/prototype/S25.4.5_A1.1_T1.js](https://github.com/tc39/test262/blob/91d06f50b5626214a76b5c315d88cd287913e6fc/test/built-ins/Promise/prototype/S25.4.5_A1.1_T1.js)
     does not test the semantics it describes and should be re-written
-  - [ ] [25.4.5Properties of the Promise Prototype Object](https://tc39.github.io/ecma262/#sec-properties-of-the-promise-prototype-object)
+  - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
+    [25.4.5Properties of the Promise Prototype
+    Object](https://tc39.github.io/ecma262/#sec-properties-of-the-promise-prototype-object)
     Replace "weak" `instanceof` test with "strong" test for value of
     [[Prototype]] internal slot
 
