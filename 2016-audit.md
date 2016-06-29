@@ -264,7 +264,7 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - [ ] remove tests for ConversionError and RegExpError
+  - [x] remove tests for ConversionError and RegExpError
 - Coverage holes
   - [ ] Add test restricting ":" following BindingIdentifier
 - Notes
@@ -454,7 +454,7 @@ Status: review complete
   - [ ] Array#sort
     - [ ] comparefn is not callable
     - [ ] return abrupt from comparefn
-    - [ ] reutrn abrupt from ToNumber(comparefn)
+    - [ ] return abrupt from ToNumber(comparefn)
     - [ ] ToNumber(comparefn) when it returns equiv type values for 1 and -1
   - [ ] [22.2.3.5 %TypedArray%.prototype.copyWithin](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.copywithin)
     preservation of bit-level encoding
