@@ -425,20 +425,29 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] `y` should not effect the meaning of `^`
-  - [ ] Special casing of RegExp prototype as "this" value in `global`,
+  - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
+    `y` should not effect the meaning of `^`
+  - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
+    Special casing of RegExp prototype as "this" value in `global`,
     `ignoreCase`, `multiline`, `source`, `sticky`, and `unicode`
-  - [ ] [21.2.5.10 get RegExp.prototype.source](https://tc39.github.io/ecma262/#sec-get-regexp.prototype.source)
+  - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
+    [21.2.5.10 get RegExp.prototype.source](https://tc39.github.io/ecma262/#sec-get-regexp.prototype.source)
     Semantics are not tested at all
-  - [ ] [21.2.6.1 lastIndex](https://tc39.github.io/ecma262/#sec-lastindex)
+  - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
+    [21.2.6.1 lastIndex](https://tc39.github.io/ecma262/#sec-lastindex)
     property enumerability; this test should be updated:
     test/built-ins/RegExp/prototype/lastIndex/S15.10.7.5_A9.js
-  - [ ] String.prototype methods: most are missing RequireCoercibleObject abrupt completions
-  - [ ] String#charAt: ToInteger(pos) operations
-  - [ ] String#charCodeAt: isNaN checks; ToInteger(pos) operations
-  - [ ] length of String instances, including prop-desc
+  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+    String.prototype methods: most are missing RequireCoercibleObject abrupt completions
+  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+    String#charAt: ToInteger(pos) operations
+  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+    String#charCodeAt: isNaN checks; ToInteger(pos) operations
+  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+    length of String instances, including prop-desc
 - Notes
-  - [ ] `test/language/literals/regexp/u-unicode-esc-bounds.js` should be updated
+  - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
+    `test/language/literals/regexp/u-unicode-esc-bounds.js` should be updated
     with the correct lower boundary
   - Some tests are asserting language features for obj instances of String, they are irrelevant to the String ctor.
 
