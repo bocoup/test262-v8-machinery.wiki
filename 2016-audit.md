@@ -436,7 +436,6 @@ Status: review complete
   - [ ] String.prototype methods: most are missing RequireCoercibleObject abrupt completions
   - [ ] String#charAt: ToInteger(pos) operations
   - [ ] String#charCodeAt: isNaN checks; ToInteger(pos) operations
-  - [ ] String.prototype [ @@iterator ]: Missing coverage of the returned iterator object (tests for .next calls are present on built-ins/StringIteratorPrototype)
   - [ ] length of String instances, including prop-desc
 - Notes
   - [ ] `test/language/literals/regexp/u-unicode-esc-bounds.js` should be updated
