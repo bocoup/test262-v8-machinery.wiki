@@ -128,8 +128,7 @@ Status: review complete
     [12.3.4 Function Calls](https://tc39.github.io/ecma262/#sec-function-calls)
     honoring WithBaseObject (`this` value of CallExpression inside a `with`
     statement)
-  - [x] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
-    [12.2.5.2 Runtime Semantics:
+  - [x] [12.2.5.2 Runtime Semantics:
     ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
     "spread element" (we only have tests for spread in function call
     positions); test submitted: [gh-672](https://github.com/tc39/test262/pull/672)
