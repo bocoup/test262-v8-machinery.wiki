@@ -184,20 +184,26 @@ Status: review complete
     test coverage initially). We've submitted a patch to make the extent of
     B.3.2 clear https://github.com/tc39/ecma262/pull/607
 - Coverage holes
-  - [ ] [13.3.2](https://tc39.github.io/ecma262/#sec-variable-statement)
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    [13.3.2](https://tc39.github.io/ecma262/#sec-variable-statement)
     Reference is created prior to evaluation of right-hand side
-  - [ ] [13.12 The switch
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    [13.12 The switch
     Statement](https://tc39.github.io/ecma262/#sec-iteration-statements)
     - early errors (duplicate declarations/re-declarations in CaseBlock)
-  - [ ] [13.4Empty
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    [13.4Empty
     Statement](https://tc39.github.io/ecma262/#sec-empty-statement) Completion
     value
-  - [ ] Explicitly disallowing labelled function declarations in non-strict
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    Explicitly disallowing labelled function declarations in non-strict
     code while AnnexB (B.3.2) is applied
-  - [ ] [13.7 Iteration
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    [13.7 Iteration
     Statements](https://tc39.github.io/ecma262/#sec-empty-statement) correct
     parsing/execution of `let[` in head of `for` statements
-  - [ ] [13.13 Labelled
+  - [ ] **Under review** [gh-715](https://github.com/tc39/test262/pull/715)
+    [13.13 Labelled
     Statements](https://tc39.github.io/ecma262/#sec-labelled-statements) does
     not recognize "continue" completions
 - Notes
