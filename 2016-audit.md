@@ -222,8 +222,11 @@ Status: review complete
 - Coverage holes
   - [ ] [14.1 Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
     - Early errors for SuperCall and SuperProperte
-  - [ ] [14.2 Arrow Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
-    - Early error for "ArrowParameters Contains YieldExpression"
+  - [x] (already covered by
+    [param-dflt-yield-expr.js](https://github.com/tc39/test262/blob/a3fffa754bdb3b78e955f34cb73074ebef6e20ad/test/language/expressions/arrow-function/param-dflt-yield-expr.js))
+    ~~[14.2 Arrow Function
+    Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+    - ~~Early error for "ArrowParameters Contains YieldExpression"~~
   - [ ] [14.3 Method Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
     - property descriptor for accessor methods (note the enumerability
       distinction between Object Initializers and ClassTail)
