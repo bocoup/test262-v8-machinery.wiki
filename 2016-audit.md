@@ -220,28 +220,34 @@ Status: review complete
     to clarify the language around this detail:
     https://github.com/tc39/ecma262/pull/610
 - Coverage holes
-  - [ ] [14.1 Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+  - [ ] **Under review** [gh-717](https://github.com/tc39/test262/pull/717)
+    [14.1 Function Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
     - Early errors for SuperCall and SuperProperte
   - [x] \(already covered by
     [param-dflt-yield-expr.js](https://github.com/tc39/test262/blob/a3fffa754bdb3b78e955f34cb73074ebef6e20ad/test/language/expressions/arrow-function/param-dflt-yield-expr.js))
     ~~[14.2 Arrow Function
     Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)~~
     - ~~Early error for "ArrowParameters Contains YieldExpression"~~
-  - [ ] [14.3 Method Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
+  - [ ] **Under review** [gh-717](https://github.com/tc39/test262/pull/717)
+    [14.3 Method Definitions](https://tc39.github.io/ecma262/#sec-function-definitions)
     - property descriptor for accessor methods (note the enumerability
       distinction between Object Initializers and ClassTail)
   - [ ] **Under review** [gh-681](https://github.com/tc39/test262/pull/681)
     14.4.14 - YieldExpression (especially delegating yield)
-  - [ ] [12.3.3.1.1 Runtime Semantics:
+  - [ ] **Under review** [gh-688](https://github.com/tc39/test262/pull/688)
+    [12.3.3.1.1 Runtime Semantics:
     EvaluateNew](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     realm of TypeError thrown when applied to a non-constructor function
-  - [ ] [14.4.12 Runtime Semantics:
+  - [ ] **Under review** [gh-717](https://github.com/tc39/test262/pull/717)
+    [14.4.12 Runtime Semantics:
     PropertyDefinitionEvaluation](https://tc39.github.io/ecma262/#sec-generator-function-definitions-runtime-semantics-propertydefinitionevaluation)
     Error from DefinePropertyOrThrow during method definition
-  - [ ] [14.5.13 Runtime Semantics:
+  - [ ] **Under review** [gh-717](https://github.com/tc39/test262/pull/717)
+    [14.5.13 Runtime Semantics:
     ClassDefinitionEvaluation](https://tc39.github.io/ecma262/#sec-runtime-semantics-classdefinitionevaluation)
     Observable array iteration during execution of "inferred" constructor
-  - [ ] [14.5.14 Runtime Semantics:
+  - [ ] **Under review** [gh-718](https://github.com/tc39/test262/pull/718)
+    [14.5.14 Runtime Semantics:
     BindingClassDeclarationEvaluation](https://tc39.github.io/ecma262/#sec-runtime-semantics-bindingclassdeclarationevaluation)
     & [14.5.15 Runtime Semantics:
     Evaluation](https://tc39.github.io/ecma262/#sec-class-definitions-runtime-semantics-evaluation)
