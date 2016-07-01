@@ -32,12 +32,13 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] 8.1.1.2.1 - honoring `withEnvironment` (e.g. making sure that a
+  - [x] 8.1.1.2.1 - honoring `withEnvironment` (e.g. making sure that a
     @@unscopables property on the global scope does not do anything);
     tests submitted: [gh-675](https://github.com/tc39/test262/pull/675)
-  - [ ] 8.1.1.2.2 - creating a binding for a non-configurable, no-writable
-    property; included in forthcoming patch for "scripts"
-  - [ ] 8.1.2.1 - error thrown during HasBinding check; tests submitted:
+  - [ ] **Under review** [gh-689](https://github.com/tc39/test262/pull/689)
+    8.1.1.2.2 - creating a binding for a non-configurable, no-writable
+    property
+  - [x] 8.1.2.1 - error thrown during HasBinding check; tests submitted:
     [gh-675](https://github.com/tc39/test262/pull/675)
 - Notes
   - Object Environment Records: CreateMutableBinding and InitializeBinding may
