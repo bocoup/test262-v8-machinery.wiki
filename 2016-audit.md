@@ -638,5 +638,12 @@ Status: review complete
   - [ ] Proxy[[setPrototypeOf]] handler new observable order
     - If booleanTrapResult is false, return false before checking [[IsExtensible]]
       on the Proxy's target, this can be observed.
+  - [ ] Some common steps on Proxy traps are not covered
+    - [ ] if trap is undefined call target's internal (we don't check the values of this call)
+    - [ ] if trap is null call target's internal
+    - [ ] Abrupt completions on getting trap value
+    - [ ] Abrupt completions calling target internals
+    - [ ] Assert trap non-callable values throwing a TypeError (currently testing with a single value on many)
+    - [ ] If a trap calls other internals, assert the order
 - Notes
   - (none)
