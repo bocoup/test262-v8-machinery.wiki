@@ -124,7 +124,7 @@ Status: review complete
     IsValidSimpleAssignmentTarget](https://tc39.github.io/ecma262/#sec-semantics-static-semantics-isvalidsimpleassignmenttarget)
     negative syntax test for recursive application through cover grammar (e.g.
     `([]) = []`)
-  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+  - [x] [gh-695](https://github.com/tc39/test262/pull/695)
     [12.3.4 Function Calls](https://tc39.github.io/ecma262/#sec-function-calls)
     honoring WithBaseObject (`this` value of CallExpression inside a `with`
     statement)
@@ -132,16 +132,16 @@ Status: review complete
     ArrayAccumulation](https://tc39.github.io/ecma262/#sec-runtime-semantics-arrayaccumulation)
     "spread element" (we only have tests for spread in function call
     positions); test submitted: [gh-672](https://github.com/tc39/test262/pull/672)
-  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+  - [x] [gh-695](https://github.com/tc39/test262/pull/695)
     [12.2.6.1 Static Semantics: Early
     Errors](https://tc39.github.io/ecma262/#sec-object-initializer-static-semantics-early-errors)
     early error for CoverInitializedName (e.g. `({ a = 1 })`)
-  - [ ] **Under review** [gh-687](https://github.com/tc39/test262/pull/687)
+  - [x] [gh-687](https://github.com/tc39/test262/pull/687)
     [12.3.5 The super
     Keyword](https://tc39.github.io/ecma262/#sec-super-keyword)
     Coverage here is very light, and organized inconsistently. Instead of
     `language/statements/class/super/`, we need `language/expressions/super/`.
-  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+  - [x] [gh-695](https://github.com/tc39/test262/pull/695)
     [12.3.8 Meta
     Properties](https://tc39.github.io/ecma262/#sec-meta-properties) We have
     tests for use of `new.target` from within an arrow function (which is
@@ -149,11 +149,11 @@ Status: review complete
     usages, as well. Note that since the expression simply returns the result
     of the GetNewTarget abstract operation, we are implicitly testing it
     through a number of other tests that use that abstract operation.
-  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+  - [x] [gh-695](https://github.com/tc39/test262/pull/695)
     [12.5.3 The delete
     Operator](https://tc39.github.io/ecma262/#sec-delete-operator)
     ReferenceError from deleting a SuperReference
-  - [ ] **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+  - [x] [gh-695](https://github.com/tc39/test262/pull/695)
     [12.14 Conditional Operator ( ?
     :)](https://tc39.github.io/ecma262/#sec-conditional-operator) contextual
     usage of `in` operator
@@ -263,7 +263,7 @@ Status: review complete
   - (none)
 - Coverage holes
   - [ ] [15.1 Scripts](https://tc39.github.io/ecma262/#sec-scripts)
-    - **Under review** [gh-695](https://github.com/tc39/test262/pull/695)
+    - [gh-695](https://github.com/tc39/test262/pull/695)
       `new.target` early error (and permitted use in eval code)
     - `super` early error (and permitted use in eval code)
   - [ ] [15.2 Modules](https://tc39.github.io/ecma262/#sec-modules)
@@ -541,35 +541,35 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     name and length properties of GeneratorFunction ctor
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     extensibility test for GeneratorFunction ctor
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     extensibility test for GeneratorFunction prototype
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     missing prop-desc tests for GeneratorFunction.prototype
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     missing prop-desc test for GeneratorFunction.prototype.prototype
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     missing tests for GeneratorFunction.prototype.constructor
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     missing tests for the length property on instances
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     GeneratorFunction: SyntaxError when parameters Contains YieldExpression
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     GeneratorFunction: `prototype` property of instance
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Generator.prototype.next validation
-    - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+    - [x] [gh-700](https://github.com/tc39/test262/pull/700)
       TypeError when this is not object (missing coverage for a few types)
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Generator.prototype.return validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Generator.prototype.throws validation
     - [ ] TypeError when this is not object (missing coverage for a few types)
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Generator#return completion value when invoked from "completed" state
   - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
     [25.4.1.3.1 Promise Reject
@@ -614,9 +614,9 @@ Status: review complete
     - `this` value has a "poisoned" `then` property
     - Abrupt completion returned by `then`
 - Notes
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Improve description for GeneratorPrototype/return/from-state-executing.js
-  - [ ] **Under review** [gh-700](https://github.com/tc39/test262/pull/700)
+  - [x] [gh-700](https://github.com/tc39/test262/pull/700)
     Improve contents of GeneratorPrototype/return/from-state-suspended-start.js, as we can observe from the GeneratorBody along with uses of yield.
   - [ ] **Under review** [gh-701](https://github.com/tc39/test262/pull/701)
     [Promise/prototype/S25.4.5_A1.1_T1.js](https://github.com/tc39/test262/blob/91d06f50b5626214a76b5c315d88cd287913e6fc/test/built-ins/Promise/prototype/S25.4.5_A1.1_T1.js)
