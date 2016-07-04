@@ -5,7 +5,7 @@
 Status: review complete
 
 - Spec bugs/editorial changes
-  - [ ] Various typos
+  - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Various typos
 - Coverage holes
   - [ ] Realms test for Proxy's [[DefineOwnProperty]] trap (SM fails, V8
     passes)
@@ -50,7 +50,7 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - [ ] Various typos
+  - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Various typos
 - Coverage holes
   - [ ] [9.1.6.3
     ValidateAndApplyPropertyDescriptor](https://tc39.github.io/ecma262/#sec-validateandapplypropertydescriptor)
@@ -102,7 +102,7 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - Minor typo
+  - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Minor typo
 - Coverage holes
 - Notes
   - Only superficial verification of literal values conducted; a more thorough
@@ -114,9 +114,9 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - HasComputedPropertyKey looks to be superfluous. We're proposing it's
+  - [x] HasComputedPropertyKey looks to be superfluous. We're proposing it's
     removal here: https://github.com/tc39/ecma262/pull/605
-  - Substitutional expressions for tagged templates are evaluated, but
+  - [ ] Substitutional expressions for tagged templates are evaluated, but
     subsequent Reference values are never retrieved. We submitted this patch to
     address that: https://github.com/tc39/ecma262/pull/609
 - Coverage holes
@@ -215,8 +215,8 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - Minor typo
-  - The spec allows for non-strict anonymous function declarations, although
+  - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Minor typo
+  - [x] The spec allows for non-strict anonymous function declarations, although
     the strictness of module code makes this impossible. We submitted a patch
     to clarify the language around this detail:
     https://github.com/tc39/ecma262/pull/610
