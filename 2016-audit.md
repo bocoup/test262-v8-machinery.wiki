@@ -7,8 +7,8 @@ Status: review complete
 - Spec bugs/editorial changes
   - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Various typos
 - Coverage holes
-  - [ ] Realms test for Proxy's [[DefineOwnProperty]] trap (SM fails, V8
-    passes)
+  - [ ] **Under review** [gh-688](https://github.com/tc39/test262/pull/688)
+    Realms test for Proxy's [[DefineOwnProperty]] trap (SM fails, V8 passes)
   - [x] Data Block byte initialization [gh-663](https://github.com/tc39/test262/pull/663)
 - Notes
   - (none)
