@@ -56,10 +56,14 @@ Status: review complete
     ValidateAndApplyPropertyDescriptor](https://tc39.github.io/ecma262/#sec-validateandapplypropertydescriptor)
     current coverage very difficult to assess--over 1,100 existing tests with
     non-descriptive names
-  - [ ] [9.2.8
+  - [x] ~~[9.2.8
     MakeConstructor](https://tc39.github.io/ecma262/#sec-makeconstructor) -
     four different combinations of [[Writable]] and [[Configurable]] property
-    desciptor values for `constructor`
+    desciptor values for `constructor`~~ Already covered by:
+    - test/language/statements/class/definition/prototype-property.js
+    - test/language/statements/class/definition/constructor-property.js
+    - test/language/statements/function/13.2-17-1.js
+    - test/language/statements/function/13.2-18-1.js
   - [ ] [9.2.12
     FunctionDeclarationInstantiation](https://tc39.github.io/ecma262/#sec-functiondeclarationinstantiation)
     - creation of arguments object when "arguments" is an element of
@@ -87,13 +91,26 @@ Status: review complete
   - [ ] [10.1 Source Text](https://tc39.github.io/ecma262/#sec-source-text) -
     UTF16Encoding and UTF16Decode throughout the spec; basically, surrogate
     pairs support.
-    - [ ] decodeURI, decodeURIComponent, encodeURI, encodeURIComponent
+    - [x] ~~decodeURI, decodeURIComponent, encodeURI, encodeURIComponent~~
+      covered by:
+      - `test/built-ins/encodeURI/S15.1.3.3_A2.4_T1.js`
+      - `test/built-ins/encodeURIComponent/S15.1.3.4_A2.4_T1.js`
+      - `test/built-ins/decodeURI/S15.1.3.1_A2.5_T1.js`
+      - `test/built-ins/decodeURIComponent/S15.1.3.2_A2.5_T1.js`
     - [x] String.prototype.codePointAt
-    - [x] RegExp literal
-    - [ ] Identifier names
-    - [ ] String literals
-    - [ ] Template literals
-    - [ ] String.prototype.toLowerCase
+    - [ ] **Under review** [gh-722](https://github.com/tc39/test262/pull/722) RegExp literal
+    - [x] ~~Identifier names~~ Syntactic forms do not themselves need "support"
+      for surrogate pairs--the feature is only appreciable from the APIs that
+      interface with string values
+    - [x] ~~String literals~~ Syntactic forms do not themselves need "support"
+      for surrogate pairs--the feature is only appreciable from the APIs that
+      interface with string values
+    - [x] ~~Template literals~~ Syntactic forms do not themselves need
+      "support" for surrogate pairs--the feature is only appreciable from the
+      APIs that interface with string values
+    - [x] ~~String.fromCodePoint~~ covered by `test/built-ins/String/fromCodePoint/return-string-value.js`
+    - [x] ~~String.prototype.toLowerCase~~ covered by `String/prototype/toLowerCase/supplementary_plane.js`
+    - [x] ~~String.prototype.toUpperCase~~ covered by `String/prototype/toUpperCase/supplementary_plane.js`
 - Notes
   - (none)
 
@@ -104,6 +121,9 @@ Status: review complete
 - Spec bugs/editorial changes
   - [x] [gh-617](https://github.com/tc39/ecma262/pull/617) Minor typo
 - Coverage holes
+  - [ ] **Under review** [gh-723](https://github.com/tc39/test262/pull/723)
+    Early error for RegExp literal whose flags contain a Unicode escape
+    sequence
 - Notes
   - Only superficial verification of literal values conducted; a more thorough
     review of may find coverage holes, but given the history of these features,
