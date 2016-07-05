@@ -63,6 +63,7 @@ Issue | [5064 - Preparser does not restrict duplicate parameters in arrow functi
 Issue | [5090 - Inaccurate error message](https://bugs.chromium.org/p/v8/issues/detail?id=5090) | Unconfirmed
 Issue | [5131 - Abrupt completions from delegating yield are not honored](https://bugs.chromium.org/p/v8/issues/detail?id=5131) | Confirmed
 Issue | [5132 - Protocol violation incorrectly completes normally](https://bugs.chromium.org/p/v8/issues/detail?id=5132) | Confirmed
+Issue | [5181 - DCHECK fails when Proxy target has a null prototype](https://bugs.chromium.org/p/v8/issues/detail?id=5181) | Unconfirmed
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
 
