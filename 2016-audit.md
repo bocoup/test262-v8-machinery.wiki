@@ -299,7 +299,7 @@ Status: review complete
 Status: review complete
 
 - Spec bugs/editorial changes
-  - [x] remove tests for ConversionError and RegExpError
+  - [x] [gh-698](https://github.com/tc39/test262/pull/698)remove tests for ConversionError and RegExpError
 - Coverage holes
   - [ ] Add test restricting ":" following BindingIdentifier
 - Notes
@@ -329,20 +329,20 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] 18.2.2 isFinite
-    - [ ] throws on Symbol arguments
-    - [ ] return abrupt completion from ToNumber
-    - [ ] ToNumber followed by ToPrimitive
-      - [ ] assert uses of @@ToPrimitive
-    - [ ] might improve tests for length property
-    - [ ] might improve assertions
-  - [ ] 18.2.3 isNaN
-    - [ ] throws on Symbol arg
-    - [ ] return abrupt completion from ToNumber
-    - [ ] ToNumber followed by ToPrimitive
-      - [ ] assert uses of @@ToPrimitive
-    - [ ] might improve tests for length property
-    - [ ] might improve assertions
+  - [ ] __under review__ [gh-714](https://github.com/tc39/test262/pull/714) 18.2.2 isFinite
+    - throws on Symbol arguments
+    - return abrupt completion from ToNumber
+    - ToNumber followed by ToPrimitive
+      - assert uses of @@ToPrimitive
+    - might improve tests for length property
+    - might improve assertions
+  - [ ] __under review__ [gh-714](https://github.com/tc39/test262/pull/714) 18.2.3 isNaN
+    - throws on Symbol arg
+    - return abrupt completion from ToNumber
+    - ToNumber followed by ToPrimitive
+      - assert uses of @@ToPrimitive
+    - might improve tests for length property
+    - might improve assertions
 - Notes
   - [ ] Improve tests replacing current with propdesc helper
   - [ ] decodeURI* and encodeURI*: lots of trailing spaces
@@ -384,57 +384,57 @@ Status: review complete
 - Coverage holes
   - [ ] prop-desc tests
   - [ ] Custom NewTarget on OrdinaryCreateFromConstructor: Number and Date
-  - [ ] Number: custom abrupt completions from ToNumber
-  - [ ] Number.EPSILON
-  - [ ] Number.isFinite (only covers length and name, different from isFinite)
-  - [ ] Number.isInteger: non-number args; -Infinity; negatives; 0s; edge cases(?)
-  - [ ] Number.isNaN: add other cases that would return true in isNaN only, but false here, like undefined, "NaN", etc
-  - [ ] Number.isSafeInteger
-  - [ ] Number.MIN_VALUE: value is approximately 5e-324, remove assertion with exact value. Otherwise, replace assertion with assert.sameValue
-  - [ ] Number.NaN: replace isNaN check
-  - [ ] Number.NEGATIVE_INFINITY: assert value. remove isFinite check
-  - [ ] Number.POSITIVE_INFINITY: assert value. remove isFinite check
-  - [ ] Number.parseFloat
-  - [ ] Number.parseInt
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number: custom abrupt completions from ToNumber
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.EPSILON
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.isFinite (only covers length and name, different from isFinite)
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.isInteger: non-number args; -Infinity; negatives; 0s; edge cases(?)
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.isNaN: add other cases that would return true in isNaN only, but false here, like undefined, "NaN", etc
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.isSafeInteger
+  - [x] [gh-679](https://github.com/tc39/test262/pull/679) Number.MIN_VALUE: value is approximately 5e-324, remove assertion with exact value. Otherwise, replace assertion with assert.sameValue
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.NaN: replace isNaN check
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.NEGATIVE_INFINITY: assert value. remove isFinite check
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.POSITIVE_INFINITY: assert value. remove isFinite check
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.parseFloat
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number.parseInt
   - [ ] Number.prototype: improve assertions where it is a Number object with value == 0
-    - [ ] Number#constructor: missing prop-desc
-    - [ ] Number#toFixed: `S15.7.4.5_A1.3_T01.js` is unnecessary; improve assertions on 1e21 cases; missing > 1e21 cases; missing abrupt completions from this and arg
-    - [ ] Number#toString: Throws if this is Symbol; ToInteger operations on radix, including abrupt completions; RangeError for out of bound radix values;
-    - [ ] Number#valueOf: this is symbol
-  - [ ] 20.2 The Math Object
-    - [ ] assert TypeErrors for no call/construct internals
-    - [ ] assert prototype is %ObjectPrototype%
+  - [x] [gh-682](https://github.com/tc39/test262/pull/682) Number#constructor: missing prop-desc
+  - [ ] Number#toFixed: `S15.7.4.5_A1.3_T01.js` is unnecessary; improve assertions on 1e21 cases; missing > 1e21 cases; missing abrupt completions from this and arg
+  - [ ] Number#toString: Throws if this is Symbol; ToInteger operations on radix, including abrupt completions; RangeError for out of bound radix values;
+  - [ ] Number#valueOf: this is symbol
+  - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2 The Math Object
+    - assert TypeErrors for no call/construct internals
+    - assert prototype is %ObjectPrototype%
   - [ ] 20.2.2 Function Properties of the Math Object
     - [ ] Assert ToNumber operations
-      - [ ] throws on Symbol arg
-      - [ ] Return custom abrupt completion
-      - [ ] cast values to number
+      - throws on Symbol arg
+      - Return custom abrupt completion
+      - cast values to number
     - [ ] Fix tests with NaN (replace isNaN(x) with x !== x)
-    - [ ] Fix tests asserting the result is -0 or +0. e.g.: `if (Math.ceil(x) !== -0)`
-    - [ ] Some methods are missing `.length` prop-desc assertions
-    - [ ] 20.2.2.1 Math.abs is missing assertions (42, -42, etc)
-    - [ ] 20.2.2.3 Math.acosh
-      - [ ] Assert return when x === +Infinity
-      - [ ] Assert return on negative and/or floating numbers < 1
-    - [ ] 20.2.2.6 Math.atan: return values for -Infinity and +Infinity args are implementation
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) Fix tests asserting the result is -0 or +0. e.g.: `if (Math.ceil(x) !== -0)`
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) Some methods are missing `.length` prop-desc assertions
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.1 Math.abs is missing assertions (42, -42, etc)
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.3 Math.acosh
+      - Assert return when x === +Infinity
+      - Assert return on negative and/or floating numbers < 1
+    - [x] [gh-679](https://github.com/tc39/test262/pull/679) 20.2.2.6 Math.atan: return values for -Infinity and +Infinity args are implementation
     dependent, Math.PI/2 is not reliable to assert them as in `isEqual(Math.atan(x),Math.PI/2)`
-    - [ ] 20.2.2.11 Math.clz32: missing edge cases and other numbers as values, including NaN, Infinity,
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.11 Math.clz32: missing edge cases and other numbers as values, including NaN, Infinity,
     `> 2 ** 32`, etc
-    - [ ] 20.2.2.17 Math.fround: missing returns for `If x is one of +0, -0, +∞, -∞, return x.`,
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.17 Math.fround: missing returns for `If x is one of +0, -0, +∞, -∞, return x.`,
     especially when the initial value of x is not a number. e.g.:
     `Math.fround(new Number(Infinity)) === Infinity`
-    - [ ] 20.2.2.18 Math.hypot: missing coverage for -0
-    - [ ] 20.2.2.19 Math.imul: missing coverage for results
-    - [ ] 20.2.2.21 Math.log1p: missing coverage for results
-    - [ ] 20.2.2.24 Math.max
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.18 Math.hypot: missing coverage for -0
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.19 Math.imul: missing coverage for results
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.21 Math.log1p: missing coverage for results
+    - 20.2.2.24 Math.max
       - [ ] missing prop-desc and length prop-desc
-      - [ ] compare -0 and +0 (current assertions does not secure that)
-    - [ ] 20.2.2.25 Math.min
+      - [x] [gh-692](https://github.com/tc39/test262/pull/692) compare -0 and +0 (current assertions does not secure that)
+    - 20.2.2.25 Math.min
       - [ ] missing prop-desc and length prop-desc
-      - [ ] compare -0 and +0 (current assertions does not secure that)
-    - [ ] 20.2.2.29 Math.sign: missing assertions where x is not zero and not NaN
-    - [ ] 20.2.2.30 Math.sin: missing coverage for x === +0
-    - [ ] 20.2.2.35 Math.trunc
+      - [x] [gh-692](https://github.com/tc39/test262/pull/692) compare -0 and +0 (current assertions does not secure that)
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.29 Math.sign: missing assertions where x is not zero and not NaN
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.30 Math.sin: missing coverage for x === +0
+    - [x] [gh-692](https://github.com/tc39/test262/pull/692) 20.2.2.35 Math.trunc
       - [ ] `Math.trunc_Infinity.js` is wrong, asserting `Math.trunc(.9) === 0`
       - [ ] Assertions with negative message, e.g.: `"Math.trunc produces incorrect result for 10"`
   - [ ] 20.3.2.2 Date ( value )
@@ -447,11 +447,11 @@ Status: review complete
     - [ ] Date.prototype.valueOf: many tests are covering the `Date` constructor; missing coverage for thisTimeValue validations
 - Notes
   - [ ] Date.now: Remove duplicate/unnecessary test file: `15.9.4.4-0-4.js`
-  - [ ] rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
+  - [gh-690](https://github.com/tc39/test262/pull/690) rewrite tests for 20.2.2.8 Math.atan2, especially S15.8.2.5_A1.js
   - [ ] rewrite tests for 20.2.2.24 Math.max
-  - [ ] built-ins/Number/symbol-number-coercion.js is covering parts beyond the built-in, needs cleanup
-  - Number.isInteger steps 4 and 5 can be replaced by SameValue(number, integer), non-observable change, same behavior
-  - [ ] built-ins/Date/prototype/* has some wrong info when testing for non writable props but mentioning DontEnum
+  - [gh-682](https://github.com/tc39/test262/pull/682) built-ins/Number/symbol-number-coercion.js is covering parts beyond the built-in, needs cleanup
+  - (ecma262) Number.isInteger steps 4 and 5 can be replaced by SameValue(number, integer), non-observable change, same behavior
+  - built-ins/Date/prototype/* has some wrong info when testing for non writable props but mentioning DontEnum
 
 ## 21 Text Processing
 
@@ -499,13 +499,13 @@ Status: review complete
     - [ ] return abrupt from comparefn
     - [ ] return abrupt from ToNumber(comparefn)
     - [ ] ToNumber(comparefn) when it returns equiv type values for 1 and -1
-  - [ ] [22.2.3.5 %TypedArray%.prototype.copyWithin](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.copywithin)
+  - [x] [gh-707](https://github.com/tc39/test262/pull/707) [22.2.3.5 %TypedArray%.prototype.copyWithin](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.copywithin)
     preservation of bit-level encoding
-  - [ ] [22.2.3.6 %TypedArray%.prototype.entries](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.entries)
+  - [x] [gh-708](https://github.com/tc39/test262/pull/708) [22.2.3.6 %TypedArray%.prototype.entries](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.entries)
     Iterator's prototype is the ArrayIteratorPrototype
-  - [ ] [22.2.3.16 %TypedArray%.prototype.keys](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.keys)
+  - [x] [gh-708](https://github.com/tc39/test262/pull/708) [22.2.3.16 %TypedArray%.prototype.keys](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.keys)
     Iterator's prototype is the ArrayIteratorPrototype
-  - [ ] [22.2.4.6 TypedArrayCreate](https://tc39.github.io/ecma262/#typedarray-create)
+  - [] _partially covered_ in [gh-708](https://github.com/tc39/test262/pull/708) [22.2.4.6 TypedArrayCreate](https://tc39.github.io/ecma262/#typedarray-create)
     Verification of `[[ArrayLength]]`; observable from `of`, `from`,
     `#filter`, `#map`, and `#slice`; `#subarray` will need a unique test which
     asserts that the verification does *not* take place
@@ -513,7 +513,7 @@ Status: review complete
      - `TypedArray.of.call(function() { return new Int8Array(2); }, 1)` should pass
   - [ ] [22.2.3.26 %TypedArray%.prototype.sort](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.sort)
     Sort order of +0 and -0 (current test is inadequate)
-  - [ ] [22.2.3.30 %TypedArray%.prototype.values](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.values)
+  - [x] [gh-708](https://github.com/tc39/test262/pull/708) [22.2.3.30 %TypedArray%.prototype.values](https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.values)
     Iterator's prototype is the ArrayIteratorPrototype
   - [ ] [22.2.4.3 TypedArray ( typedArray )](https://tc39.github.io/ecma262/#typedarray-create)
     - Verify that array buffer contents are copied
@@ -524,9 +524,9 @@ Status: review complete
 - Notes
   - [ ] Array#sort: the test in S15.4.4.11_A2.2_T1.js can have a better description
   - [ ] Array#sort: S15.4.4.11_A2.2_T2.js and S15.4.4.11_A2.2_T3.js are duplicates
-  - [ ] %TypedArray%.prototype.length: the tests named `this-is-not-object.js`
+  - [x] [gh-708](https://github.com/tc39/test262/pull/708) %TypedArray%.prototype.length: the tests named `this-is-not-object.js`
     and `this-is-not-object-strict-mode.js` should be merged into a single file
-  - [ ] Tests for using `call` or `apply` with static TypedArray methods do not
+  - [x] [gh-708](https://github.com/tc39/test262/pull/708) Tests for using `call` or `apply` with static TypedArray methods do not
     need `testWithTypedArrayConstructors` and do not belong in
     `built-ins/TypedArrays/`
   - [ ] Test for `TypedArray(typedArray)` should be updated to verify that the
@@ -655,10 +655,10 @@ Status: review complete
 - Spec bugs/editorial changes
   - (none)
 - Coverage holes
-  - [ ] Proxy[[setPrototypeOf]] handler new observable order
+  - [ ] **Under review** [gh-716](https://github.com/tc39/test262/pull/716): Proxy[[setPrototypeOf]] handler new observable order
     - If booleanTrapResult is false, return false before checking [[IsExtensible]]
       on the Proxy's target, this can be observed.
-  - [ ] Some common steps on Proxy traps are not covered
+  - [ ] __in progress__: Some common steps on Proxy traps are not covered
     - [ ] if trap is undefined call target's internal (we don't check the values of this call)
     - [ ] if trap is null call target's internal
     - [ ] Abrupt completions on getting trap value
