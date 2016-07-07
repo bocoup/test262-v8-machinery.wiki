@@ -64,16 +64,16 @@ Status: review complete
     - test/language/statements/class/definition/constructor-property.js
     - test/language/statements/function/13.2-17-1.js
     - test/language/statements/function/13.2-18-1.js
-  - [ ] [9.2.12
+  - [ ] **Under review** [gh-726](https://github.com/tc39/test262/pull/726) [9.2.12
     FunctionDeclarationInstantiation](https://tc39.github.io/ecma262/#sec-functiondeclarationinstantiation)
     - creation of arguments object when "arguments" is an element of
       functionNames but hasParameterExpressions is true (implicit, but a
       possible source of bugs)
     - conditions that disable "mapped" arguments object
-  - [ ] [9.4.1.2
+  - [ ] **Under review** [gh-726](https://github.com/tc39/test262/pull/726) [9.4.1.2
     [[Construct]]](https://tc39.github.io/ecma262/#sec-bound-function-exotic-objects-construct-argumentslist-newtarget)
     overriding the NewTarget when constructing a bound function
-  - [ ] [9.4.3.1
+  - [ ] **Under review** [gh-726](https://github.com/tc39/test262/pull/726) [9.4.3.1
     [[GetOwnProperty]]](https://tc39.github.io/ecma262/#sec-string-exotic-objects-getownproperty-p)
     Property descriptor for numeric indices
 - Notes
