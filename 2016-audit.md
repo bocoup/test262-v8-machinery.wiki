@@ -286,8 +286,10 @@ Status: review complete
   - [ ] [15.1 Scripts](https://tc39.github.io/ecma262/#sec-scripts)
     - [gh-695](https://github.com/tc39/test262/pull/695)
       `new.target` early error (and permitted use in eval code)
-    - `super` early error (and permitted use in eval code)
-  - [ ] [15.2 Modules](https://tc39.github.io/ecma262/#sec-modules)
+    - **Under review** [gh-719](https://github.com/tc39/test262/pull/719) `super`
+      early error (and permitted use in eval code)
+  - [ ] **Under review** [gh-719](https://github.com/tc39/test262/pull/719)
+    `super` [15.2 Modules](https://tc39.github.io/ecma262/#sec-modules)
     - [~Return] production parameter
     - Re-export of IdentifierName which is an invalid IdentifierReference
     - Early error for export of IdentifierReference
@@ -472,13 +474,13 @@ Status: review complete
     [21.2.6.1 lastIndex](https://tc39.github.io/ecma262/#sec-lastindex)
     property enumerability; this test should be updated:
     test/built-ins/RegExp/prototype/lastIndex/S15.10.7.5_A9.js
-  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+  - [x] [gh-712](https://github.com/tc39/test262/pull/712)
     String.prototype methods: most are missing RequireCoercibleObject abrupt completions
-  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+  - [x] [gh-712](https://github.com/tc39/test262/pull/712)
     String#charAt: ToInteger(pos) operations
-  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+  - [x] [gh-712](https://github.com/tc39/test262/pull/712)
     String#charCodeAt: isNaN checks; ToInteger(pos) operations
-  - [ ] **Under review** [gh-712](https://github.com/tc39/test262/pull/712)
+  - [x] [gh-712](https://github.com/tc39/test262/pull/712)
     length of String instances, including prop-desc
 - Notes
   - [ ] **Under review** [gh-711](https://github.com/tc39/test262/pull/711)
