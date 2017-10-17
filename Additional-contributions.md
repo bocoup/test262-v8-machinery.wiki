@@ -65,6 +65,8 @@ Issue | [5131 - Abrupt completions from delegating yield are not honored](https:
 Issue | [5132 - Protocol violation incorrectly completes normally](https://bugs.chromium.org/p/v8/issues/detail?id=5132) | Confirmed
 Issue | [5181 - DCHECK fails when Proxy target has a null prototype](https://bugs.chromium.org/p/v8/issues/detail?id=5181) | Unconfirmed
 Issue | [6944 - new BigInt(number) Fatal error](https://bugs.chromium.org/p/v8/issues/detail?id=6944) | Unconfirmed
+Issue | [6950 - BigInt(0n) returns undefined](https://bugs.chromium.org/p/v8/issues/detail?id=6950) | Unconfirmed
+
 
 
 
