@@ -160,6 +160,9 @@ Patch | [gh-563: [editorial] Remove tautological condition](https://github.com/t
 Patch | [gh-565: Normative: Return this on %TypedArray%.prototype.set](https://github.com/tc39/ecma262/pull/565) | Won't fix
 Patch | [gh-576: [editorial] Correct typos](https://github.com/tc39/ecma262/pull/576) | Under review
 Patch | [gh-579: [editorial] Assert normal completion value](https://github.com/tc39/ecma262/pull/579) | Under review
+Issue | [proposal-async-iteration: [normative] One more modified function: FunctionAllocate](https://github.com/tc39/proposal-async-iteration/issues/124) | Under review
+
+
 
 ## HTML View of the Draft
 
