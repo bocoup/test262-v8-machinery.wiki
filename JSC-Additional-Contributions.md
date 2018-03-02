@@ -11,7 +11,8 @@ Bug | [Typo in ToBigInt64 #126](https://github.com/tc39/proposal-bigint/issues/1
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-? | [link]() | Filed
+Feature | [Update to JSC runtime to use it's built-in $/$262 - which enables tests that require `$262.agent.*` #48](https://github.com/bterlson/eshost/pull/48) | Merged
+Patch | [Updated host DYLD_FRAMEWORK_PATH string match to avoid casing or rename mismatches #52](https://github.com/bterlson/eshost/pull/53) | Merged
 
 
 ## test262-harness 
