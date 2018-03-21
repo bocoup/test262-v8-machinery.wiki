@@ -14,7 +14,7 @@ Type  | Link                                                           | Status
 Spec Bug | Incorrect assert (additional code path found) in [FunctionAllocate #124](https://github.com/tc39/proposal-async-iteration/issues/124) | Merged
 
 
-## `export * as namespace from 'foomod.js'`specification proposal
+## `export * as namespace from 'foomod.js'` specification proposal
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
