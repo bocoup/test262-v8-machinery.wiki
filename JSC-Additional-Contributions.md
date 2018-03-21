@@ -4,8 +4,21 @@
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Bug | [Typo in ToBigInt64 #126](https://github.com/tc39/proposal-bigint/issues/126) | Filed
+Spec Bug | variable name typo [ToBigInt64 #126](https://github.com/tc39/proposal-bigint/issues/126) | Merged
+Spec Bug | number wrap algorithm bug [ToBigInt64 #128](https://github.com/tc39/proposal-bigint/pull/128) | Merged
 
+## async iteration
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Spec Bug | Incorrect Assert (additional code path found): [FunctionAllocate #124](https://github.com/tc39/proposal-async-iteration/issues/124) | Merged
+
+
+## `export * as namespace from 'foomod.js'`
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Spec Bug | Missing production in Static Semantics: [ExportedNames #9](https://github.com/tc39/proposal-export-ns-from/pull/9) | Merged
 
 ## eshost
 
