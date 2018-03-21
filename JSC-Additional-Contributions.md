@@ -1,24 +1,25 @@
 # Additional Contributions
 
-## BigInt 
+## BigInt specification proposal
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Spec Bug | variable name typo [ToBigInt64 #126](https://github.com/tc39/proposal-bigint/issues/126) | Merged
-Spec Bug | number wrap algorithm bug [ToBigInt64 #128](https://github.com/tc39/proposal-bigint/pull/128) | Merged
+Spec Bug | variable name typo in [ToBigInt64 #126](https://github.com/tc39/proposal-bigint/issues/126) | Merged
+Spec Bug | number wrap algorithm bug in [ToBigInt64 #128](https://github.com/tc39/proposal-bigint/pull/128) | Merged
 
-## async iteration
+## async iteration specification proposal
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Spec Bug | Incorrect Assert (additional code path found): [FunctionAllocate #124](https://github.com/tc39/proposal-async-iteration/issues/124) | Merged
+Spec Bug | Incorrect assert (additional code path found) in [FunctionAllocate #124](https://github.com/tc39/proposal-async-iteration/issues/124) | Merged
 
 
-## `export * as namespace from 'foomod.js'`
+## `export * as namespace from 'foomod.js'`specification proposal
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Spec Bug | Missing production in Static Semantics: [ExportedNames #9](https://github.com/tc39/proposal-export-ns-from/pull/9) | Merged
+
 
 ## eshost
 
