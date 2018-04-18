@@ -161,8 +161,9 @@ Patch | [gh-565: Normative: Return this on %TypedArray%.prototype.set](https://g
 Patch | [gh-576: [editorial] Correct typos](https://github.com/tc39/ecma262/pull/576) | Under review
 Patch | [gh-579: [editorial] Assert normal completion value](https://github.com/tc39/ecma262/pull/579) | Under review
 Issue | [proposal-async-iteration: [normative] One more modified function: FunctionAllocate](https://github.com/tc39/proposal-async-iteration/issues/124) | Under review
+Issue | [proposal-bigint: [normative] Additional clarification re: new and super ](https://github.com/tc39/proposal-bigint/pull/145) | Open
 
-
+https://github.com/tc39/proposal-bigint/pull/145
 
 ## HTML View of the Draft
 
