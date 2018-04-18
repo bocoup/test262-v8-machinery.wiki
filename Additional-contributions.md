@@ -163,8 +163,6 @@ Patch | [gh-579: [editorial] Assert normal completion value](https://github.com/
 Issue | [proposal-async-iteration: [normative] One more modified function: FunctionAllocate](https://github.com/tc39/proposal-async-iteration/issues/124) | Under review
 Issue | [proposal-bigint: [normative] Additional clarification re: new and super ](https://github.com/tc39/proposal-bigint/pull/145) | Open
 
-https://github.com/tc39/proposal-bigint/pull/145
-
 ## HTML View of the Draft
 
 Type  | Link                                                           | Status
