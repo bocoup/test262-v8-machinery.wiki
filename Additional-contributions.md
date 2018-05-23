@@ -189,5 +189,3 @@ Issue | [es6draft - gh-12: Incorrect Function Length](https://github.com/anba/es
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Bug | [[css-typed-om] 6.3. CSSUnitValue Serialization unit string bug #761](https://github.com/w3c/css-houdini-drafts/issues/761) (This was discovered while reviewing Numeric Literal Separator vs Extension Literal proposal | Open
-
-https://github.com/w3c/css-houdini-drafts/issues/761
