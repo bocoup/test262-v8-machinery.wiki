@@ -182,3 +182,12 @@ Patch | [bterlson / test262-harness - gh-39: Avoid errors in inter-process test 
 ~~Issue~~ | ~~[es6draft - gh-9: Function `name` property incorrectly derived from description-less Symbol](https://github.com/anba/es6draft/issues/9)~~ | Invalid
 Issue | [es6draft - gh-11: Misbehaving RegExp-likes can crash the VM](https://github.com/anba/es6draft/issues/11) | Open
 Issue | [es6draft - gh-12: Incorrect Function Length](https://github.com/anba/es6draft/issues/12) | Open
+
+
+## HTML View of the Draft
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Bug | [[css-typed-om] 6.3. CSSUnitValue Serialization unit string bug #761](https://github.com/w3c/css-houdini-drafts/issues/761) (This was discovered while reviewing Numeric Literal Separator vs Extension Literal proposal | Open
+
+https://github.com/w3c/css-houdini-drafts/issues/761
