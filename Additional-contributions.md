@@ -95,6 +95,14 @@ Issue | [1271646 - NaN value canonicalized inconsistently](https://bugzilla.mozi
 
 \*\*\* Closed as duplicated. Although, the remaining issue got extended from Set only to Set, Map and WeakMap.
 
+
+## ChakraCore
+
+Type  | Link                                                           | Status
+------|----------------------------------------------------------------|-------
+Issue | [Dynamic Imports: import() must produce a SyntaxError #5270](https://github.com/Microsoft/ChakraCore/issues/5270) | Filed
+
+
 ## Test262
 
 Type  | Link                                                           | Status
