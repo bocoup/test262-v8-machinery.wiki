@@ -100,7 +100,8 @@ Issue | [1271646 - NaN value canonicalized inconsistently](https://bugzilla.mozi
 
 Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
-Issue | [Dynamic Imports: import() must produce a SyntaxError #5270](https://github.com/Microsoft/ChakraCore/issues/5270) | Filed
+Issue | [Dynamic Imports: import() must produce a SyntaxError #5270](https://github.com/Microsoft/ChakraCore/issues/5270) NOTE: This may be related to the -ESModule flag | Closed
+Issue | [Test262/eshost runtime feature request: -module flag for ch #5274](https://github.com/Microsoft/ChakraCore/issues/5274) | Filed
 
 
 ## Test262
