@@ -66,8 +66,7 @@ Issue | [5132 - Protocol violation incorrectly completes normally](https://bugs.
 Issue | [5181 - DCHECK fails when Proxy target has a null prototype](https://bugs.chromium.org/p/v8/issues/detail?id=5181) | Unconfirmed
 Issue | [6944 - new BigInt(number) Fatal error](https://bugs.chromium.org/p/v8/issues/detail?id=6944) | Unconfirmed
 Issue | [6950 - BigInt(0n) returns undefined](https://bugs.chromium.org/p/v8/issues/detail?id=6950) | Unconfirmed
-
-
+Issue | [7874 - Respect OrdinaryOwnPropertyKeys order](https://bugs.chromium.org/p/v8/issues/detail?id=7874) Filed as a result of [test coverage improvements](https://github.com/tc39/test262/pull/1580) | Confirmed
 
 
 \* Erik filed this after we discovered the bug while writing `test/language/block-scope/syntax/early-errors/class-definition-evaluation-scriptbody-duplicate-binding.js`
