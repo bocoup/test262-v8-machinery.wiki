@@ -101,7 +101,8 @@ Type  | Link                                                           | Status
 ------|----------------------------------------------------------------|-------
 Issue | [Dynamic Imports: import() must produce a SyntaxError #5270](https://github.com/Microsoft/ChakraCore/issues/5270) NOTE: This may be related to the -ESModule flag | Closed
 Issue | [Test262/eshost runtime feature request: -module flag for ch #5274](https://github.com/Microsoft/ChakraCore/issues/5274) | Filed
-
+Issue | [Atomics.wake(...) always returns 0 on non-win32 platforms #5368
+](https://github.com/Microsoft/ChakraCore/issues/5368) | Filed
 
 ## Test262
 
